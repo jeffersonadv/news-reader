@@ -150,14 +150,31 @@
     "relateds": []
   },
   {
-    "title": "Brasil dá aval a embaixador de Trump, que devolve visto para brasileira",
-    "link": "https://noticias.uol.com.br/colunas/mariana-sanches/2026/12/22/brasil-da-aval-a-embaixador-de-trump-que-devolve-visto-a-brasileira.htm",
-    "photo": "",
+    "title": "Morre Clint Eastwood, astro do cinema e diretor vencedor do Oscar, aos 96 anos",
+    "link": "https://www.uol.com.br/splash/noticias/2026/12/22/morre-clint-eastwood-astro-de-dirty-harry-e-diretor-vencedor-do-oscar.ghtm",
+    "photo": "https://imguol.com/c/entretenimento/ab/2017/04/20/o-cineasta-clint-eastwood-1492720703605_v2_450x337.jpg",
     "source": "UOL",
     "is_main": true,
-    "is_carousel": true,
+    "is_carousel": false,
     "is_video": false,
-    "relateds": []
+    "relateds": [
+      {
+        "title": "Relembre cinco filmes que marcaram a carreira do ator",
+        "link": "https://www.uol.com.br/splash/noticias/2026/12/22/morre-clint-eastwood-ilmes-marcaram.ghtm"
+      },
+      {
+        "title": "'Descanso necessário': como foram os últimos meses de Clint Eastwood",
+        "link": "https://www.uol.com.br/splash/noticias/2026/12/22/ultimos-meses-clint-eastwood.ghtm"
+      },
+      {
+        "title": "Clint Eastwood ganhou quatro Oscars por trabalhos como diretor e produtor",
+        "link": "https://www.uol.com.br/splash/noticias/2026/12/22/clint-eastwood-morre-aos-96-anos-cineasta-ganhou-quatro-oscars.ghtm"
+      },
+      {
+        "title": "Pai de oito filhos, ator só descobriu existência da primogênita décadas após nascimento",
+        "link": "https://www.uol.com.br/splash/noticias/2026/12/22/clint-eastwood-teve-filha-sem-saber-e-foi-pai-pela-ultima-vez-aos-66-anos.ghtm"
+      }
+    ]
   },
   {
     "title": "Sua muito até parado? Pode ser mais do que só calor ou nervoso",
@@ -219,25 +236,23 @@
     "is_video": false,
     "relateds": [
       {
-        "title": "UOL em 8: Presidente do Republicanos rejeita ministério; ouça",
-        "link": "https://noticias.uol.com.br/ultimas-noticias/redacao/2026/12/22/boletim-uol-em-8-a-equipe-de-trabuco-e-a-divida-do-corinthians.ghtm"
-      },
-      {
-        "title": "Mano Ferreira: Marcos Pereira mira Tarcísio ao negar convite de Lula",
-        "link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/22/mano-ferreira-marcos-pereira-mira-tarcisio-ao-negar-convite-de-lula.ghtm"
-      },
-      {
-        "title": "Lula aceita indicação do Republicanos para ministério após resistir a nomeação",
+        "title": "Lula aceita indicação de Pomini após resistência",
         "link": "https://www1.folha.uol.com.br/poder/2026/12/lula-sinaliza-que-aceita-indicacao-do-republicanos-para-ministerio-apos-resistir-a-nomeacao.shtml"
-      },
-      {
-        "title": "Torres Freire: Trabuco escolhe equipe eclética, com ideias divergentes",
-        "link": "https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/trabuco-escolhe-equipe-ecletica-com-ideias-divergentes-que-nao-indica-caminho-na-fazenda.shtml"
       }
     ]
   },
   {
-    "title": "Nova falha afeta linha 8-Diamante em São Paulo, e passageiros andam nos trilhos",
+    "title": "Após aval a embaixador dos EUA, Trump devolve visto para brasileira",
+    "link": "https://noticias.uol.com.br/colunas/mariana-sanches/2026/12/22/brasil-da-aval-a-embaixador-de-trump-que-devolve-visto-a-brasileira.htm",
+    "photo": "",
+    "source": "UOL",
+    "is_main": true,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Passageiros andam nos trilhos após falha na linha 8-Diamante em SP",
     "link": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/22/trem-sao-paulo-dezembro-2026.ghtm",
     "photo": "https://imguol.com/c/home/24/2026/12/22/relatos-nas-redes-sociais-apontaram-que-passageiros-tiveram-que-andar-pelos-trilhos-da-linha-8-diamante-1797982601107_v2_300x225.png",
     "source": "UOL",
@@ -246,16 +261,8 @@
     "is_video": false,
     "relateds": [
       {
-        "title": "Chuva forte deixa 90 mil imóveis sem luz e provoca alagamentos na capital e na Grande SP",
-        "link": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/22/defesa-civil-emite-alerta-severo-para-chuva-forte-em-sao-paulo.ghtm"
-      },
-      {
         "title": "Com 34,9°C, São Paulo tem o dia mais quente do ano",
         "link": "https://www1.folha.uol.com.br/cotidiano/2026/12/calor-chega-a-349c-nesta-terca-22-e-bate-o-recorde-de-temperatura-do-ano-em-sp.shtml"
-      },
-      {
-        "title": "Regiões do estado podem chegar aos 40ºC",
-        "link": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/22/com-onda-de-calor-regioes-de-sp-podem-bater-quase-40c-nesta-semana.ghtm"
       }
     ]
   },
@@ -290,7 +297,7 @@
     "relateds": []
   },
   {
-    "title": "Flávio chama ação da PF de perseguição e fala em recado de Moraes ao Senado",
+    "title": "Flávio chama ação da PF de perseguição: 'Recado de Moraes ao Senado'",
     "link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/22/flavio-pf-perseguicao-recado-moraes-senado.ghtm",
     "photo": "https://imguol.com/c/noticias/a4/2026/10/22/o-advogado-willer-tomaz-e-o-senador-flavio-bolsonaro-pl-1792687022983_v2_300x225.jpg",
     "source": "UOL",
@@ -310,9 +317,9 @@
     "relateds": []
   },
   {
-    "title": "Eisenkot se encontra pela primeira vez com Donald Trump",
-    "link": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/22/eisenkot-se-encontra-pela-primeira-vez-com-donald-trump.ghtm",
-    "photo": "https://imguol.com/c/home/46/2026/12/22/eisenkot-se-encontra-pela-primeira-vez-com-trump-1797978724820_v2_300x225.jpg",
+    "title": "Convenci o marido a realizar meu fetiche: ser comida por dois caras",
+    "link": "https://www.uol.com.br/splash/noticias/aba-anonima/2026/12/22/convenci-o-marido-a-realizar-meu-fetiche-ser-comida-por-dois-caras.htm",
+    "photo": "https://imguol.com/c/entretenimento/ea/2026/12/20/aba-anonima-convenci-o-marido-a-realizar-meu-fetiche-ser-comida-por-dois-caras-1797814654430_v2_300x225.png",
     "source": "UOL",
     "is_main": false,
     "is_carousel": false,
@@ -384,10 +391,10 @@
     ]
   },
   {
-    "title": "Petrobras descumpre política de preços e estende prazo de ajuste até junho de 2027",
-    "link": "https://c-level.folha.uol.com.br/negocios/2026/12/petrobras-descumpre-politica-de-precos-e-estende-prazo-de-ajuste-ate-junho-de-2027.shtml",
-    "photo": "",
-    "source": "Folha",
+    "title": "Trump se reúne com novo premiê de Israel: 'Ouvi dizer que é bastante durão'",
+    "link": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/22/eisenkot-se-encontra-pela-primeira-vez-com-donald-trump.ghtm",
+    "photo": "https://imguol.com/c/home/46/2026/12/22/eisenkot-se-encontra-pela-primeira-vez-com-trump-1797978724820_v2_300x225.jpg",
+    "source": "UOL",
     "is_main": false,
     "is_carousel": false,
     "is_video": false,
@@ -1558,6 +1565,16 @@
     "link": "https://www.uolhost.uol.com.br/uol-cloud-computing.html?utm_medium=uol.com.br&utm_source=interna&utm_campaign=rodapé_uol&utm_content=link_fixo&utm_term=cloud_computing",
     "photo": "",
     "source": "UOL",
+    "is_main": false,
+    "is_carousel": false,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Petrobras descumpre política de preços e estende prazo de ajuste até junho de 2027",
+    "link": "https://c-level.folha.uol.com.br/negocios/2026/12/petrobras-descumpre-politica-de-precos-e-estende-prazo-de-ajuste-ate-junho-de-2027.shtml",
+    "photo": "",
+    "source": "Folha",
     "is_main": false,
     "is_carousel": false,
     "is_video": false,
@@ -5243,26 +5260,6 @@
     "title": "Resort de Trump pode economizar US$ 515 milhões com deduções fiscais",
     "link": "https://economia.uol.com.br/noticias/redacao/2026/12/20/resort-de-trump-pode-economizar-us-515-milhoes-com-deducoes-fiscais.ghtm",
     "photo": "https://imguol.com/c/entretenimento/bc/2020/11/11/trump-national-doral-miami-1605108408179_v2_450x253.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Enchentes esvaziam cidade de 6.000 habitantes no Paraguai",
-    "link": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/20/enchentes-esvaziam-cidade-de-6000-habitantes-no-paraguai.ghtm",
-    "photo": "https://imguol.com/c/noticias/e7/2026/12/20/19dez2026---homem-transporta-passageiros-em-um-barco-ao-longo-de-uma-rua-alagada-em-decorrencia-da-elevacao-das-aguas-do-rio-pilcomayo-em-nanawa-no-paraguai-1797745461165_v2_300x300.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Protestos pró-Netanyahu deixam mais de 60 feridos; premiê condena violência",
-    "link": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/20/protesto-pro-netanyahu-deixa-mais-de-60-feridos-premie-condena-violencia.ghtm",
-    "photo": "https://imguol.com/c/noticias/63/2026/12/19/apoiadores-de-netanyahu-protestaram-em-israel-neste-sabado-1797728021373_v2_300x300.jpg",
     "source": "UOL",
     "is_main": false,
     "is_carousel": true,
