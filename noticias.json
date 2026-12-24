@@ -150,14 +150,19 @@
     "relateds": []
   },
   {
-    "title": "Cerveja e picanha em linha com IPCA dão a Lula 3 menor inflação do real",
-    "link": "https://economia.uol.com.br/noticias/redacao/2026/12/24/inflacao-lula-3.ghtm",
+    "title": "Gonet pede que Fachin reassuma o comando do caso Master no STF",
+    "link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/24/gonet-pede-volta-imediata-de-fachin-ao-comando-do-caso-master.ghtm",
     "photo": "",
     "source": "UOL",
     "is_main": true,
-    "is_carousel": true,
+    "is_carousel": false,
     "is_video": false,
-    "relateds": []
+    "relateds": [
+      {
+        "title": "'Defendo a instituição, mas não o indefensável', diz Fachin sobre crise no STF",
+        "link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/24/defendo-a-instituicao-mas-nao-o-indefensavel-diz-fachin.ghtm"
+      }
+    ]
   },
   {
     "title": "Sua muito até parado? Pode ser mais do que só calor ou nervoso",
@@ -170,12 +175,1234 @@
     "relateds": []
   },
   {
-    "title": "Trabuco acena à Faria Lima e à esquerda",
+    "title": "Novo plano golpista expõe riscos da dosimetria",
+    "link": "https://noticias.uol.com.br/colunas/josias-de-souza/2026/12/23/novo-plano-golpista-expoe-riscos-da-acusacao-oca-e-da-dosimetria.htm",
+    "photo": "https://conteudo.imguol.com.br/c/home/c0/2019/04/01/josias-de-souza-1554165233531_100x100.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "A irrelevância começa antes dos números ruins",
+    "link": "https://economia.uol.com.br/colunas/junior-borneli/2026/12/24/a-irrelevancia-comeca-antes-dos-numeros-ruins.htm",
+    "photo": "https://conteudo.imguol.com.br/c/home/1a/2026/09/24/junior-borneli-1790259652395_v2_100x100.png",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Congresso dificulta aborto legal a meninas estupradas",
+    "link": "https://noticias.uol.com.br/colunas/leonardo-sakamoto/2026/12/24/de-presente-de-natal-congresso-dificulta-aborto-legal-a-meninas-estupradas.htm",
+    "photo": "https://conteudo.imguol.com.br/c/home/1e/2026/01/07/leonardo-sakamoto---colunista-1767818290321_v2_100x100.png",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Corinthians não tem time e ainda perde jogadores",
+    "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/23/pvc-corinthians-nao-tem-time-zero-contratacoes-e-ainda-perdendo-jogadores.ghtm",
+    "photo": "https://conteudo.imguol.com.br/c/home/40/2019/01/14/pvc-1547459239301_100x100.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Educação, Meio Ambiente e centrão são entraves para Lula fechar ministérios",
+    "link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/24/educacao-meio-ambiente-e-centrao-sao-entraves-para-lula-fechar-ministerios.ghtm",
+    "photo": "https://imguol.com/c/home/08/2026/12/24/presidente-lula-na-cupula-do-g20-em-joanesburgo-23-de-novembro-de-2025-reutersesa-alexander-1798130875755_300x225.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": false,
+    "is_video": false,
+    "relateds": [
+      {
+        "title": "Veja quem são os ministros já anunciados",
+        "link": "https://www.uol.com.br/flash/?c=82155bda5e44ca6ad3bffa5db51f31b820261223"
+      },
+      {
+        "title": "Lula 4 pode bater recorde de ministérios de Dilma",
+        "link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/24/lula-pode-ter-41-ministerios-e-superar-recorde-de-dilma.ghtm"
+      },
+      {
+        "title": "Ministras devem assumir pastas da Igualdade Racial e da Pessoa Idosa com verba curta e emendas",
+        "link": "https://www1.folha.uol.com.br/cotidiano/2026/12/ministras-devem-assumir-pastas-da-igualdade-racial-e-da-pessoa-idosa-com-verba-curta-e-emendas.shtml"
+      }
+    ]
+  },
+  {
+    "title": "PT e DF revisam planos de segurança para posse de Lula após ameaça de atentado",
+    "link": "https://www1.folha.uol.com.br/colunas/painel/2026/12/pt-e-df-revisam-planos-de-seguranca-para-posse-de-lula-apos-ameaca-de-atentado.shtml",
+    "photo": "https://imguol.com/c/noticias/ee/2023/11/17/31dez2022---rampa-do-palacio-do-planalto-e-preparada-para-a-posse-1700260794035_v2_300x225.jpg",
+    "source": "Folha",
+    "is_main": false,
+    "is_carousel": false,
+    "is_video": false,
+    "relateds": [
+      {
+        "title": "Mano Ferreira: Operação mostra avanço no combate a extremistas",
+        "link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/23/mano-ferreira-operacao-mostra-avanco-no-combate-a-extremistas.ghtm"
+      }
+    ]
+  },
+  {
+    "title": "Lula 3 tem menor inflação do real com cerveja e picanha em linha com IPCA",
+    "link": "https://economia.uol.com.br/noticias/redacao/2026/12/24/inflacao-lula-3.ghtm",
+    "photo": "",
+    "source": "UOL",
+    "is_main": true,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": [
+      {
+        "title": "Lula publica decreto com novo valor do salário mínimo; veja o que muda",
+        "link": "https://www1.folha.uol.com.br/mercado/2026/12/veja-o-que-muda-com-o-novo-salario-minimo-de-r-1743-em-2027.shtml"
+      }
+    ]
+  },
+  {
+    "title": "Fifa tira seis transfer bans do Corinthians, mas dois ainda travam reforços",
+    "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/24/fifa-tira-seis-transfer-bans-do-corinthians-mas-dois-ainda-travam-reforcos.ghtm",
+    "photo": "https://imguol.com/c/esporte/76/2026/11/29/sergio-janikian-novo-presidente-do-corinthians-1795922431320_v2_300x225.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Polícia pede prisão de responsável por obra perto de casa que foi soterrada na Grande SP",
+    "link": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/24/policia-pede-prisao-de-responsavel-por-obra-ao-lado-de-casa-que-caiu.ghtm",
+    "photo": "https://imguol.com/c/noticias/eb/2026/12/24/23dez2026---deslizamento-em-franco-da-rocha-sp-deixou-3-pessoas-mortas-1-adolescente-de-17-anos-foi-resgatada-com-vida-1798120098300_v2_300x225.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": [
+      {
+        "title": "Bombeiros encontram corpo da 3ª vítima de deslizamento",
+        "link": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/23/deslizamento-de-terra-soterra-pessoas-em-franco-da-rocha-sp.ghtm"
+      }
+    ]
+  },
+  {
+    "title": "Estado do RJ tem mais de 57 mil imóveis sem luz na véspera de Natal e sob calor extremo",
+    "link": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/24/rio-tem-41-mil-imoveis-sem-luz-na-vespera-de-natal-e-sob-calor-extremo.ghtm",
+    "photo": "",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": false,
+    "is_video": false,
+    "relateds": [
+      {
+        "title": "Massa de ar quente eleva calor em SP; Rio pode ter 40°C no Natal",
+        "link": "https://www1.folha.uol.com.br/cotidiano/2026/12/massa-de-ar-quente-reduz-chuvas-e-eleva-calor-em-sp-rio-pode-ter-40c-no-natal.shtml"
+      }
+    ]
+  },
+  {
+    "title": "Carro elétrico mais econômico do Brasil gasta R$ 0,12 por km; veja lista",
+    "link": "https://www.uol.com.br/carros/noticias/redacao/2026/12/24/carro-eletrico-mais-economico-do-brasil-gasta-r-012-por-km-veja-lista.htm",
+    "photo": "https://imguol.com/c/entretenimento/7d/2026/06/24/geely-ex2-1782328458776_v2_300x225.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": false,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "UOL x AOL: a guerra secreta que derrubou uma gigante americana no Brasil",
+    "link": "https://www.uol.com.br/tilt/noticias/redacao/2026/12/21/welcome-to-vietnam-a-guerra-secreta-que-o-uol-travou-contra-a-aol.htm",
+    "photo": "https://conteudo.imguol.com.br/c/noticias/f3/2026/12/18/2-prime-uol-x-aol-indice-1797626153148_v2_544x682.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "A saga do ex-CEO da Hurb após quebrar e deixar 173 mil processos",
+    "link": "https://economia.uol.com.br/noticias/redacao/2026/12/19/os-321-dias-de-foragido-do-ex-ceo-da-hurb-que-acumula-173-mil-processos.htm",
+    "photo": "https://conteudo.imguol.com.br/c/tab/b9/2026/12/18/prime---hurb-indice-1797617975272_v2_544x682.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": [
+      {
+        "title": "Shiatsu, filme do Facebook: o espírito de startup da Hurb",
+        "link": "https://economia.uol.com.br/noticias/redacao/2026/12/19/shiatsu-stock-option-filme-do-facebook-o-espirito-de-startup-da-hurb.htm"
+      },
+      {
+        "title": "Caso 123milhas enfrenta novas dívidas de R$ 196 mi",
+        "link": "https://economia.uol.com.br/noticias/redacao/2026/12/19/parado-desde-2025-caso-123milhas-enfrenta-novas-dividas-de-r-196-milhoes.ghtm"
+      }
+    ]
+  },
+  {
+    "title": "Por que na Suécia todos assistem a este mesmo desenho todo dia 24 de dezembro",
+    "link": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/24/por-que-milhoes-de-suecos-assistem-ao-pato-donald-na-vespera-de-natal.ghtm",
+    "photo": "https://imguol.com/c/noticias/b9/2026/12/21/pato-donald-tornou-se-simbolo-de-uma-tradicao-natalina-que-atravessa-geracoes-na-suecia-1797866882218_v2_300x300.png",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Kit com 12 potes herméticos sai a R$ 103; papel higiênico Neve tem 41% off",
+    "link": "https://www.uol.com.br/guia-de-compras/ao-vivo/2025/06/18/monitor-de-ofertas-uol.htm",
+    "photo": "https://conteudo.imguol.com.br/c/guia-de-compras/b5/2026/12/24/kit-com-12-potes-hermeticos-quadrados-amobox-1798115063002_v2_150x112.png",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Reforços de A a Z: veja nomes que podem ser presente de Natal do seu time",
+    "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/24/presentes-de-a-a-z-veja-15-nomes-que-podem-ser-reforcos-do-seu-time.ghtm",
+    "photo": "https://imguol.com/c/esporte/97/2026/09/09/deyverson-da-ldu-durante-aquecimento-antes-de-partida-contra-o-palmeiras-no-nubank-parque-1788991703157_v2_300x225.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": false,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Militares irão rastrear 'voo' do Papai Noel pelo mundo",
+    "link": "https://economia.uol.com.br/colunas/todos-a-bordo/2026/12/24/militares-irao-rastrear-voo-do-papai-noel-chegada-ja-teve-sequestro.htm",
+    "photo": "https://imguol.com/c/colunas/c9/2026/12/23/papai-noel-e-o-condutor-do-expresso-polar-em-frente-a-um-caca-f-16-um-dos-modelos-que-podem-interceptar-o-voo-de-treno-do-bom-velhinho-na-noite-de-natal-1797997187266_v2_300x225.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": [
+      {
+        "title": "Veja como acompanhar",
+        "link": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/24/veja-como-acompanhar-o-papai-noel-em-tempo-real-neste-natal.ghtm"
+      }
+    ]
+  },
+  {
+    "title": "São Paulo esgota possibilidades com Botafogo, e Artur deixará o clube",
+    "link": "https://www.uol.com.br/esporte/colunas/gabriel-sa/2026/12/24/sao-paulo-esgota-possibilidades-com-botafogo-e-artur-deixara-o-clube.htm",
+    "photo": "https://conteudo.imguol.com.br/c/esporte/81/2026/10/17/artur-do-sao-paulo-comemora-gol-contra-o-vasco-pelo-brasileirao-1792288581359_v2_300x225.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": [
+      {
+        "title": "Clube pega R$ 107 milhões em empréstimos com cotas de TV em garantia",
+        "link": "https://www.uol.com.br/esporte/colunas/pedro-lopes/2026/12/24/sao-paulo-pega-r-107-milhoes-em-emprestimos-com-cotas-de-tv-em-garantia.htm"
+      }
+    ]
+  },
+  {
+    "title": "Chefe do PL no Rio contraria Flávio e defende bloco pró-Motta",
+    "link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/24/chefe-do-pl-no-rio-contraria-flavio-e-defende-bloco-pro-motta.ghtm",
+    "photo": "",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": false,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Projeto quer retirar de circulação notas de R$ 50, R$ 100 e R$ 200",
+    "link": "https://economia.uol.com.br/noticias/redacao/2026/12/24/projeto-de-lei-retirar-circulacao-notas-r-50-r-100-r-200.ghtm",
+    "photo": "",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": false,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Sergipe é o único estado do país com todas as praias boas para banho",
+    "link": "https://www1.folha.uol.com.br/cotidiano/2026/12/sergipe-e-o-unico-estado-do-pais-com-todas-as-praias-boas-para-banho.shtml",
+    "photo": "https://imguol.com/c/home/d1/2026/12/24/praia-de-pirambu-no-litoral-norte-de-sergipe-1798129390186_300x225.jpg",
+    "source": "Folha",
+    "is_main": false,
+    "is_carousel": false,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Vai passar o Natal no litoral de SP? UOL no Verão tem atividades para você",
+    "link": "https://www.uol.com.br/vivabem/noticias/redacao/2026/12/24/uol-no-verao-em-maresias-tem-esportes-musica-e-lazer.ghtm",
+    "photo": "https://imguol.com/c/entretenimento/77/2026/12/23/uol-no-verao-2027-1798057693485_v2_300x225.png",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": false,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Apagamento de murais nas ruas de SP é desprezo a referências urbanas",
+    "link": "https://www1.folha.uol.com.br/blogs/andancas-na-metropole/2026/12/apagamento-de-murais-nas-ruas-de-sp-e-desprezo-a-referencias-urbanas.shtml",
+    "photo": "https://conteudo.imguol.com.br/c/home/34/2026/09/14/vicente-vilardaga-1789421206026_v2_100x100.jpg",
+    "source": "Folha",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Rivalidade e apelo levam CBF a optar por Flamengo x Palmeiras em Brasília",
+    "link": "https://www.uol.com.br/esporte/futebol/colunas/rodrigo-mattos/2026/12/24/rivalidade-e-apelo-levam-cbf-a-optar-por-flamengo-x-palmeiras-em-brasilia.htm",
+    "photo": "https://conteudo.imguol.com.br/35/2020/09/30/rodrigo-mattos-150-1601479647634_100x100.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "2027 será o ano dos psicodélicos, menos no Brasil",
+    "link": "https://www1.folha.uol.com.br/blogs/virada-psicodelica/2026/12/2027-sera-o-ano-dos-psicodelicos-menos-no-brasil.shtml",
+    "photo": "https://conteudo.imguol.com.br/dd/2021/03/16/marcelo-leite-2-150-1615893684842_100x100.jpg",
+    "source": "Folha",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Como seu carro caindo aos pedaços pode fazer você pagar menos em um zero km",
+    "link": "https://www.uol.com.br/carros/colunas/paula-gama/2026/12/24/reciclagem-entregar-carro-antigo-pode-baratear-a-compra-de-um-zero.htm",
+    "photo": "https://conteudo.imguol.com.br/8a/2021/05/12/paula-gama---autor-1620827756029_100x100.png",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Misses em 2026: mamãe vence Miss Universo e concursos voltam à TV",
+    "link": "https://f5.folha.uol.com.br/colunistas/de-faixa-a-coroa/2026/12/misses-em-2026-mamae-vence-miss-universo-e-concursos-voltam-a-tv-veja-analise-do-ano.shtml",
+    "photo": "https://conteudo.imguol.com.br/c/home/ec/2025/08/16/fabio-luis-de-paula---de-faixa-a-coroa-1755365765964_v2_100x100.jpg",
+    "source": "Folha",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Pitt, Fincher e Tarantino: 'Cliff Booth' é cinema em estado de graça",
+    "link": "https://www.uol.com.br/splash/colunas/roberto-sadovski/2026/12/24/pitt-fincher-e-tarantino-cliff-booth-e-cinema-em-estado-de-graca.htm",
+    "photo": "https://conteudo.imguol.com.br/c/noticias/c1/2019/04/01/roberto-sadovski-1554157185714_v2_100x100.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Conto do americano O. Henry talvez seja a mais bonita história de Natal já escrita",
+    "link": "https://www1.folha.uol.com.br/colunas/ruycastro/2026/12/o-presente-dos-magos.shtml",
+    "photo": "https://conteudo.imguol.com.br/c/home/13/2025/01/15/retrato-de-ruy-castro-1736952999911_100x100.jpg",
+    "source": "Folha",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "A minha inesquecível cesta de Natal do Gigante Amaral",
+    "link": "https://www.uol.com.br/esporte/colunas/milton-neves/2026/12/24/a-minha-inesquecivel-cesta-de-natal-do-gigante-amaral.htm",
+    "photo": "https://conteudo.imguol.com.br/3c/2021/05/13/milton-neves-nova-150-1620927754530_100x100.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Com vitória democrata, a Washington de 2027 será uma cidade dividida",
+    "link": "https://www1.folha.uol.com.br/colunas/lucia-guimaraes/2026/12/com-vitoria-democrata-a-washington-de-2027-sera-uma-cidade-dividida.shtml",
+    "photo": "https://conteudo.imguol.com.br/c/home/52/2020/07/31/a-jornalista-lucia-guimaraes-colunista-da-folha-spaulo-em-2000-1596220832814_100x100.jpg",
+    "source": "Folha",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Fonseca mudou o discurso, e Australian Open já não parece tão garantido",
+    "link": "https://www.uol.com.br/esporte/colunas/saque-e-voleio/2026/12/24/fonseca-mudou-o-discurso-e-australian-open-ja-nao-parece-tao-garantido.htm",
+    "photo": "https://conteudo.imguol.com.br/c1/2026/04/15/saque-e-voleio-header-1776302734291_100x100.png",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "MPF processa Globo e tenta impedir Quarto Branco e provas de resistência no BBB 27",
+    "link": "https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/mpf-processa-globo-e-tenta-impedir-quarto-branco-e-provas-de-resistencia-no-bbb-27.shtml",
+    "photo": "https://conteudo.imguol.com.br/28/2021/01/29/gabriel-vaquer-150-1611947425391_100x100.jpg",
+    "source": "Folha",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Tem futebol no Natal? Saiba onde a bola não para nem nos dias 24 e 25",
+    "link": "https://www.uol.com.br/esporte/futebol/colunas/rafael-reis/2026/12/24/tem-futebol-no-natal-saiba-onde-a-bola-nao-para-nem-nos-dias-24-e-25.htm",
+    "photo": "https://conteudo.imguol.com.br/c/home/8a/2026/01/07/rafael-reis---colunista---janeiro2026-1767819644398_v2_100x100.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Lula deveria implorar por Marina Silva",
+    "link": "https://www1.folha.uol.com.br/colunas/marilizpereirajorge/2026/12/lula-deveria-implorar-por-marina.shtml",
+    "photo": "https://conteudo.imguol.com.br/c/home/a4/2019/01/03/rio-de-janeiro-rj-brasil-30062017-retrato-da-colunista-mariliz-pereira-jorge-para-o-novo-site-do-jornal-1546546434995_100x100.jpg",
+    "source": "Folha",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Meu filho tem direito a herdar um futuro habitável",
+    "link": "https://www1.folha.uol.com.br/colunas/conrado-hubner-mendes/2026/12/meu-filho-tem-direito-a-herdar-um-futuro-habitavel.shtml",
+    "photo": "https://conteudo.imguol.com.br/c/home/69/2020/03/18/19nov2019---conrado-hubner-mendes-professor-de-direito-constitucional-da-usp-1584554724798_100x100.jpg",
+    "source": "Folha",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "2026 foi um ano de extremos",
+    "link": "https://www1.folha.uol.com.br/colunas/martinwolf/2026/12/2026-foi-um-ano-de-extremos.shtml",
+    "photo": "https://conteudo.imguol.com.br/c/home/a1/2015/07/01/martin-wolf-comentarista-chefe-de-economia-no-jornal-ingles-financial-times-1435792092102_100x100.jpg",
+    "source": "Folha",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Trabuco acena à Faria Lima e à esquerda em busca do meio-termo fiscal",
     "link": "https://economia.uol.com.br/colunas/jessica-sant-ana/2026/12/23/trabuco-acena-a-faria-lima-e-a-esquerda-e-busca-equilibrio-na-fazenda.htm",
     "photo": "https://conteudo.imguol.com.br/c5/2026/10/20/jessica-santana-header-1792501641470_100x100.png",
     "source": "UOL",
     "is_main": false,
     "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Economia de terceira via",
+    "link": "https://www1.folha.uol.com.br/blogs/claudio-hebdo/2026/12/economia-de-terceira-via.shtml",
+    "photo": "https://conteudo.imguol.com.br/c/home/6c/2022/12/15/claudio-hebdo-1671112940124_100x100.jpg",
+    "source": "Folha",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Você sabe quanto realmente custa cada uma de suas escolhas financeiras?",
+    "link": "https://www1.folha.uol.com.br/blogs/de-grao-em-grao/2026/12/voce-sabe-quanto-realmente-custa-cada-uma-de-suas-escolhas-financeiras.shtml",
+    "photo": "https://conteudo.imguol.com.br/c/home/05/2023/02/01/michael-viriato-1675278301712_100x100.jpg",
+    "source": "Folha",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Racing abre conversas por Enzo Díaz, que pode rescindir com o São Paulo",
+    "link": "https://www.uol.com.br/esporte/colunas/gabriel-sa/2026/12/23/racing-abre-conversas-por-enzo-diaz-do-sao-paulo-que-pode-rescindir.htm",
+    "photo": "https://conteudo.imguol.com.br/c/home/59/2026/04/28/gabriel-sa-1777397136938_v2_100x100.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Um ano de queda de preço no campo, o que pode não ocorrer em 2027",
+    "link": "https://www1.folha.uol.com.br/colunas/vaivem/2026/12/um-ano-de-queda-de-preco-no-campo-o-que-pode-nao-ocorrer-em-2027.shtml",
+    "photo": "https://conteudo.imguol.com.br/c/home/71/2016/08/19/mauro-zafalon-colunista-da-folha-vaivem-das-commodities-1471652898900_100x100.jpg",
+    "source": "Folha",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Qual o verdadeiro significado do Natal? Conheça história e sentido da data",
+    "link": "https://educacao.uol.com.br/noticias/2026/12/24/qual-o-verdadeiro-significado-do-natal-conheca-historia-e-sentido-da-data.ghtm",
+    "photo": "https://conteudo.imguol.com.br/c/entretenimento/25/2023/11/30/arvore-de-natal---lacos-1701354574661_v2_300x300.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Mulher morre por causa de choque em máquina de lavar em Goiás",
+    "link": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/24/mulher-morre-apos-choque-em-maquina-de-lavar-em-goias.htm",
+    "photo": "https://imguol.com/c/noticias/89/2026/12/24/andreia-foi-encontrada-caida-e-desacordada-enquanto-lavava-roupas-1798114019726_v2_300x225.png",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Maquiador ganha relógio caro de Virginia: 'Nem sei onde vou usar'",
+    "link": "https://www.uol.com.br/splash/noticias/2026/12/23/maquiador-ganha-relogio-de-luxo-de-virginia-nem-sei-onde-vou-usar.ghtm",
+    "photo": "https://imguol.com/c/entretenimento/29/2026/12/23/virginia-fonseca-presenteia-maquiador-com-relogio-de-luxo-1798075438625_v2_300x225.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Por que Simone Mendes deu à luz a filha nos EUA?",
+    "link": "https://www.uol.com.br/splash/noticias/2026/12/23/por-que-simone-mendes-deu-a-luz-a-filha-nos-eua.ghtm",
+    "photo": "https://imguol.com/62/2021/02/23/simone-mendes-gravida-de-zaya-1614083394454_v2_300x225.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Dedé Santana mostra antes e depois de procedimento estético",
+    "link": "https://www.uol.com.br/splash/noticias/2026/12/23/aos-90-anos-humorista-mostra-antes-e-depois-de-nova-harmonizacao.ghtm",
+    "photo": "https://imguol.com/c/home/cc/2026/12/23/dede-santana-exibe-antes-e-depois-de-procedimento-1798070554860_300x225.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Poliana Rocha mostra bastidores de procedimento íntimo",
+    "link": "https://www.uol.com.br/splash/noticias/2026/12/23/poliana-rocha-mostra-bastidores-de-procedimento-intimo-e-fala-em-autocuidado.htm",
+    "photo": "https://imguol.com/c/home/0f/2026/12/23/poliana-rocha-comemora-os-50-anos-com-mega-festa-em-goiaania-1798070373957_300x225.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Bebê do Acre que se engasgou com milho de pipoca recebe alta após 18 dias",
+    "link": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/24/bebe-do-acre-que-se-engasgou-com-milho-de-pipoca-recebe-alta-apos-18-dias.ghtm",
+    "photo": "https://imguol.com/c/entretenimento/87/2026/12/14/arthur-monteiro-de-1-ano-e-2-meses-engasgou-com-um-grao-de-milho-de-pipoca-1797286795833_v2_300x225.png",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": false,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Otimista, Santos trabalha para anunciar renovação de Coutinho em 2026",
+    "link": "https://www.uol.com.br/esporte/colunas/bruno-lima/2026/12/24/otimista-santos-trabalha-para-anunciar-renovacao-de-coutinho-em-2026.htm",
+    "photo": "https://imguol.com/c/esporte/68/2026/12/24/philippe-coutinho-comemora-seu-gol-pelo-santos-durante-partida-contra-o-bragantino-1798128291193_v2_300x225.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": false,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Anvisa recolhe esmaltes e percarbonato, e proíbe marca de leave-in",
+    "link": "https://noticias.uol.com.br/saude/ultimas-noticias/redacao/2026/12/24/anvisa-recolhe-esmaltes-e-percarbonato-e-proibe-leave-in.ghtm",
+    "photo": "",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": false,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Tetracampeão mundial do surfe, Medina é recebido por multidão na praia de Maresias",
+    "link": "https://www.uol.com.br/flash/?c=6b2d382eb1decbd0e4f94d36",
+    "photo": "https://conteudo.imguol.com.br/c/flash/geral/60/2026/12/24/gabriel-medina-sendo-recebido-em-maresias-apos-titulo-mundial-de-surfe-1798125700182_v2_300x225.png",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": false,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Muse, o agente de IA da Meta, promete mudar o jeito de comprar no Brasil",
+    "link": "https://economia.uol.com.br/noticias/redacao/2026/12/24/muse-o-agente-de-ia-da-meta-promete-mudar-o-jeito-de-comprar-no-brasil.ghtm",
+    "photo": "",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": false,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "O que juízes apontam em condenação de seis pela morte de Maradona",
+    "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/24/o-que-juizes-apontam-em-condenacao-de-seis-pela-morte-de-maradona.ghtm",
+    "photo": "https://imguol.com/c/esporte/2b/2024/03/06/diego-maradona-em-2020-quando-foi-tecnico-do-gimnasia-y-esgrima-1709739603488_v2_300x225.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": false,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Craques da Copa Feminina: conheça Sam Kerr, a maior artilheira da história da Austrália",
+    "link": "https://www.uol.com.br/flash/?c=6b2951cce938e41173774092",
+    "photo": "https://imguol.com/c/esporte/6a/2023/08/16/sam-kerr-da-australia-lamenta-derrota-para-a-inglaterra-pela-semifinal-da-copa-do-mundo-feminina-1692191282576_v2_300x225.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": false,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Obra de Trump expõe local de abrigo secreto da Casa Branca",
+    "link": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/24/obra-de-salao-de-trump-expoe-abrigo-secreto-da-casa-branca.ghtm",
+    "photo": "",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": false,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Morre aos 22 anos Mima Gryd, influencer brasileira que vivia em Portugal",
+    "link": "https://www.uol.com.br/splash/noticias/2026/12/24/influenciadora-mima-gryd-morre-aos-22-anos-em-portugal.ghtm",
+    "photo": "https://imguol.com/c/splash/14/2026/12/24/milena-magryd-influenciadora-brasileira-morreu-aos-22-anos-1798107647958_v2_300x225.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": false,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Dentista que depredou sala de Janja no 8/1 e mais 56 têm penas reduzidas",
+    "link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/24/dentista-que-depredou-sala-de-janja-e-mais-56-tem-pena-revista-no-81.ghtm",
+    "photo": "https://imguol.com/c/entretenimento/36/2026/12/24/vitorio-campos-da-silva-durante-invasao-ao-palacio-do-planalto-em-8-de-janeiro-1798118505728_v2_300x225.png",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": false,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Sandália plataforma Melissa tem R$ 115 off: 'Superconfortáveis'",
+    "link": "https://www.uol.com.br/flash/?c=6b2981fe888ede5eeed2f986",
+    "photo": "https://conteudo.imguol.com.br/c/flash/geral/df/2026/12/21/sandalia-plataforma-monobloco-melissa-1797882457196_v2_300x225.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": false,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Clima severo interrompe viagens de Natal e afeta 9 mil voos nos EUA",
+    "link": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/24/clima-severo-interrompe-viagens-de-natal-e-afeta-9-mil-voos-nos-eua.ghtm",
+    "photo": "https://imguol.com/c/noticias/d7/2026/12/24/viajantes-formam-fila-para-despachar-bagagens-no-aeroporto-internacional-de-minneapolis-st-paul-em-23-de-dezembro-de-2026-em-minneapolis-minnesota-1798111230661_v2_300x225.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": false,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Copa Feminina encurta calendário e traz desafio financeiro a clubes no Brasil",
+    "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/24/clubes-projetam-2027-com-otimismo-no-mercado-e-preocupacao-com-calendario.ghtm",
+    "photo": "https://imguol.com/c/esporte/2d/2026/02/12/taca-do-brasileirao-feminino-1770916078626_v2_450x337.jpg",
+    "source": "UOL",
+    "is_main": true,
+    "is_carousel": false,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Sem verba das bets, COB calcula perda de R$ 200 mi no ciclo olímpico",
+    "link": "https://www.uol.com.br/esporte/ultimas-noticias/2026/12/24/cob-projeta-perda-de-r-200-milhoes-sem-bets-mas-protege-confederacoes.ghtm",
+    "photo": "https://imguol.com/c/esporte/b7/2026/12/17/yane-marques-vice-presidente-do-cob-e-marco-la-porta-presidente-do-cob-1797519328496_v2_300x225.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "NBA: Clippers vencem Warriors e ofuscam marca de 27 mil pontos de Curry",
+    "link": "https://www.uol.com.br/esporte/ultimas-noticias/2026/12/24/clippers-vencem-warriors-e-ofuscam-marca-de-27-mil-pontos-de-curry.ghtm",
+    "photo": "https://imguol.com/c/esporte/d3/2026/12/24/stephen-curry-do-golden-state-warriors-contra-o-los-angeles-clippers-1798114446560_v2_300x300.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Celtics emendam 10ª vitória em noite de derrotas de quatro rivais em casa",
+    "link": "https://www.uol.com.br/esporte/ultimas-noticias/2026/12/24/celtics-emendam-10-vitoria-em-noite-de-derrotas-de-quatro-rivais-em-casa.ghtm",
+    "photo": "https://imguol.com/c/esporte/71/2026/12/24/jayson-tatum-do-boston-celtics-em-jogo-contra-o-portland-trail-blazers-1798114686338_v2_300x300.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Richarlison é anunciado pelo Trabzonspor, da Turquia",
+    "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/24/richarlison-trabzonspor.ghtm",
+    "photo": "https://imguol.com/c/esporte/82/2026/09/15/richarlison-do-tottenham-em-jogo-contra-o-brentford-pelo-campeonato-ingles-1789488374217_v2_300x225.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": false,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Kerolin é melhor brasileira em top 100 de jornal inglês; Putellas lidera",
+    "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/24/putellas-top-100-jornal-kerolin.ghtm",
+    "photo": "https://imguol.com/c/esporte/ad/2026/08/04/kerolin-foi-vendida-do-manchester-city-da-inglaterra-ao-barcelona-da-espanha-em-transferencia-recorde-1785881223511_v2_300x225.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": false,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Guanaes intensifica reuniões e se debruça na montagem do São Paulo de 2027",
+    "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/24/guanaes-cicero-souza-sao-paulo-reformulacao.ghtm",
+    "photo": "https://imguol.com/c/esporte/b5/2025/09/13/rafael-guanaes-tecnico-do-mirassol-durante-jogo-contra-o-gremio-1757793714316_v2_300x225.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": false,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Como é dizer adeus a Jesus? Elenco de 'The Chosen' fala sobre temporada final",
+    "link": "https://www.uol.com.br/flash/?c=6b258ef950a76bf1c72e497c",
+    "photo": "https://conteudo.imguol.com.br/c/flash/geral/fc/2026/12/18/the-chosen-1797623568104_v2_450x337.jpg",
+    "source": "UOL",
+    "is_main": true,
+    "is_carousel": false,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Cinema em 2026 celebrou Imax de 'A Odisseia' e batalhou para atrair público",
+    "link": "https://www1.folha.uol.com.br/ilustrada/2026/12/cinema-viveu-epopeia-em-2026-com-imax-a-odisseia-e-batalha-para-atrair-publico.shtml",
+    "photo": "https://imguol.com/c/parceiros/74/2026/12/08/matt-damon-em-cena-de-a-odisseia-1796783489040_v2_300x300.jpg",
+    "source": "Folha",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "De contrato vitalício, Carlos Alberto vai escolher reprises de 'A Praça É Nossa' no SBT",
+    "link": "https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/de-contrato-vitalicio-carlos-alberto-vai-escolher-reprises-de-a-praca-e-nossa-no-sbt.shtml",
+    "photo": "https://imguol.com/c/splash/98/2026/12/12/aos-90-anos-de-idade-o-apresentador-e-humorista-carlos-alberto-de-nobrega-decidiu-se-aposentar-apos-39-anos-no-ar-pelo-sbt-1797081392253_v2_300x300.jpg",
+    "source": "Folha",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Concerto do BTS e comédia com Jade Picon chegam aos cinemas; veja estreias",
+    "link": "https://guia.folha.uol.com.br/cinema/2026/12/filme-concerto-do-bts-e-comedia-com-jade-picon-chegam-aos-cinemas-veja-as-estreias-da-semana.shtml",
+    "photo": "https://imguol.com/c/home/16/2026/12/24/show-do-grupo-de-k-pop-bts-no-estadio-morumbis-em-sao-paulo-em-28-de-outubro-1798111870811_v2_300x300.jpg",
+    "source": "Folha",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Série 'Harry Potter e a Pedra Filosofal' estreia amanhã às 5h na HBO Max",
+    "link": "https://www1.folha.uol.com.br/ilustrada/2026/12/que-horas-estreia-a-serie-harry-potter-e-a-pedra-filosofal-na-hbo-max.shtml",
+    "photo": "https://imguol.com/c/home/9e/2026/12/16/dominic-mclaughlin-na-serie-harry-potter-1797436816102_v2_300x225.jpg",
+    "source": "Folha",
+    "is_main": false,
+    "is_carousel": false,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Justiça de SP manda chefe dos escrivães do Denarc usar tornozeleira eletrônica",
+    "link": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/24/justica-manda-chefe-dos-escrivaes-do-denarc-usar-tornozeleira-eletronica.htm",
+    "photo": "https://imguol.com/c/noticias/d5/2026/12/23/escrivao-do-denarc-joao-vieira-de-gois-junior-1798057461713_v2_450x337.png",
+    "source": "UOL",
+    "is_main": true,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Copan terá complexo cultural de R$ 87 milhões que resgata Niemeyer",
+    "link": "https://www1.folha.uol.com.br/ilustrada/2026/12/copan-tera-complexo-cultural-de-r-87-milhoes-que-resgata-niemeyer.shtml",
+    "photo": "https://imguol.com/c/home/b5/2026/12/24/inaugurado-em-25-de-maio-de-1966-e-projetado-por-oscar-niemeyer-as-curvas-do-copan-se-destacam-no-centro-de-sao-paulo-na-foto-a-fachada-coberta-por-telas-de-protecao-1798122437930_v2_450x253.png",
+    "source": "Folha",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Queda de balão interrompe circulação de trens na Linha 7-Rubi da CPTM, em SP",
+    "link": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/24/queda-balao-cptm.ghtm",
+    "photo": "https://imguol.com/c/noticias/c1/2026/12/24/balao-trem-1798115990942_v2_300x300.png",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Polícia mata motorista após ônibus atingir 45 veículos em Singapura",
+    "link": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/24/policia-mata-motorista-apos-onibus-atingir-45-veiculos-em-singapura.ghtm",
+    "photo": "https://imguol.com/c/noticias/bf/2026/12/24/veiculos-envolvidos-na-colisao-aparecem-ao-longo-de-uma-via-expressa-apos-um-onibus-colidir-com-varios-outros-veiculos-em-singapura-no-dia-23-de-dezembro-de-2026-um-onibus-que-se-envolveu-em-colisoes-1798112818915_v2_300x300.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Ataque em funeral mata ao menos 14 pessoas e fere dezenas no Paquistão",
+    "link": "https://www1.folha.uol.com.br/mundo/2026/12/ataque-em-funeral-mata-ao-menos-14-pessoas-no-paquistao.shtml",
+    "photo": "https://imguol.com/c/home/55/2026/12/24/pessoas-carregam-o-corpo-de-uma-vitima-de-explosao-durante-oracoes-funebres-no-paquistao-1798115141022_v2_300x300.jpg",
+    "source": "Folha",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Chuvas matam 2 e deixam 976 fora de casa em MS, que aciona Força Nacional do SUS",
+    "link": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/24/ms-aciona-forca-nacional-do-sus-apos-chuvas-deixarem-976-fora-de-casa.ghtm",
+    "photo": "https://imguol.com/c/noticias/e5/2026/12/24/chuvas-atingiram-estradas-no-mato-grosso-do-sul-2-pessoas-ja-morreram-no-estado-1798117264221_v2_300x225.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": false,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Milei vê Reino Unido enfraquecido e aposta em Trump para 'recuperar' Malvinas",
+    "link": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/24/milei-diz-que-alinhamento-com-trump-ajudara-argentina-a-recuperar-malvinas.ghtm",
+    "photo": "https://imguol.com/c/noticias/0b/2026/10/21/21out26---o-presidente-da-argentina-javier-milei-discursa-no-forum-da-nova-economia-em-madri-na-espanha-1792606736011_v2_300x225.png",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": false,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "PM de folga morre após ser baleado em roubo a casa no Morumbi, em São Paulo",
+    "link": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/24/pm-morre-morumbi.ghtm",
+    "photo": "https://imguol.com/c/noticias/e9/2026/12/24/rua-brigadeiro-armando-trompowsky-1798113700301_v2_300x225.png",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": false,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Sobe para 26 o número de mortos após forte temporal no Paraguai",
+    "link": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/24/homem-morre-apos-voltar-a-area-alagada-temporal-deixa-26-mortos.ghtm",
+    "photo": "https://imguol.com/c/noticias/c9/2026/12/24/uma-imagem-captada-por-drone-mostra-casas-inundadas-ao-longo-de-uma-avenida-apos-semanas-de-chuvas-intensas-o-paraguai-declarou-uma-catastrofe-climatica-em-todo-o-pais-depois-que-inundacoes-graves-1798116142965_v2_300x225.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": false,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Furadeira e parafusadeira WAP é ideal para quem é o 'faz-tudo' da casa",
+    "link": "https://www.uol.com.br/guia-de-compras/ultimas-noticias/2026/05/19/furadeira-e-parafusadeira-wap-e-ideal-para-quem-e-o-faz-tudo-da-casa.htm",
+    "photo": "https://imguol.com/c/guia-de-compras/b1/2026/05/15/parafusadeira-e-furadeira-bpf-12k3-wap-1778875006496_v2_300x225.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Air fryers da Philips Walita saem a partir de R$ 339 com cupom do UOL",
+    "link": "https://www.uol.com.br/flash/?c=49b74ef98adbe1aac97cbde71f838d020260519",
+    "photo": "https://imguol.com/c/guia-de-compras/e4/2026/04/24/airfryer-serie-1000-philips-walita-tem-grelha-removivel-e-e-facil-de-limpar-segundo-a-marca-1777038547247_v2_300x225.png",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Projetor, robô aspirador e mais itens estão em oferta na Shopee",
+    "link": "https://www.uol.com.br/guia-de-compras/ultimas-noticias/2026/05/19/dia-de-ofertas-uol-tem-ate-r-2200-em-cupons-na-shopee-confira-produtos.ghtm",
+    "photo": "https://imguol.com/c/guia-de-compras/c7/2026/05/19/projetor-hy300-4k-ultra-hd-1779206542573_v2_300x225.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Tênis de corrida sai por menos de R$ 270 com cupom do UOL",
+    "link": "https://www.uol.com.br/guia-de-compras/ultimas-noticias/2026/05/19/dia-de-ofertas-uol-tem-tenis-de-corrida-por-menos-de-r-300-com-cupom.ghtm",
+    "photo": "https://imguol.com/c/guia-de-compras/eb/2026/05/19/tenis-estao-oferta-na-netshoes-hoje-com-cupons-exclusivos-do-uol-1779196942611_v2_300x225.png",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Fatores genéticos podem influenciar nos problemas respiratórios?",
+    "link": "https://www.uol.com.br/play/videos/vivabem/2023/06/21/fatores-geneticos-influenciam-nos-problemas-respiratorios.htm",
+    "photo": "https://imguol.com/c/parceiros/f6/2023/01/26/infogripe-aponta-interrupcao-de-crescimento-de-casos-por-virus-sincicial-respiratorio-1674761009666_v2_300x225.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Pesquisa descobre 'gene da ansiedade' em camundongos e como desativá-lo",
+    "link": "https://www.uol.com.br/vivabem/noticias/deutsche-welle/2023/06/21/pesquisa-descobre-gene-da-ansiedade-e-como-desativa-lo.htm",
+    "photo": "https://imguol.com/c/entretenimento/48/2021/11/09/roer-unha-ansiedade-nervosismo-1636490143491_v2_300x225.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Grávida pode pintar cabelo? Veja opinião de médicos e escolha produto ideal",
+    "link": "https://www.uol.com.br/vivabem/noticias/redacao/2023/06/24/afinal-a-mulher-pode-ou-nao-pintar-cabelo-durante-gravidez-entenda.htm",
+    "photo": "https://imguol.com/c/tab/a7/2022/04/12/mulher-gravida-1649787924888_v2_300x225.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Osteomielite: o que é infecção rara que fez atriz perder parte da coluna",
+    "link": "https://www.uol.com.br/vivabem/noticias/redacao/2023/06/18/osteomielite-o-que-e-infeccao-que-fez-atriz-perder-parte-da-coluna.htm",
+    "photo": "https://imguol.com/c/entretenimento/1a/2023/06/17/estrela-de-reality-show-da-netflix-amanza-smith-1687047981068_v2_300x225.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Bateu a crise? Olhe para a missão de vida do seu signo e ache respostas",
+    "link": "https://www.uol.com.br/universa/horoscopo/noticias/redacao/2023/08/12/a-missao-de-vida-de-cada-signo-gemeos-e-comunicar-capricornio-concretizar.htm",
+    "photo": "https://imguol.com/c/parceiros/14/2019/08/15/quando-se-trata-de-realizacao-no-trabalho-a-forma-como-voce-pensa-sobre-a-sua-funcao-e-a-chave-de-tudo-1565842276008_v2_300x225.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Numerologia: o que o mês do nascimento revela sobre você no amor e sexo",
+    "link": "https://www.uol.com.br/universa/horoscopo/noticias/redacao/2023/06/24/o-mes-em-que-voce-nasceu-da-pistas-sobre-o-amor-e-o-sexo-na-sua-vida.htm",
+    "photo": "https://imguol.com/c/entretenimento/b9/2023/04/17/casal-fazendo-sexo-1681765255031_v2_300x225.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Disfarça olheiras e espinhas: aprenda a usar o corretivo e como escolher",
+    "link": "https://www.uol.com.br/universa/noticias/redacao/2023/06/23/maquiagem-corretivo-como-aplicar-e-escolher-cor.htm",
+    "photo": "https://imguol.com/c/entretenimento/10/2021/08/24/mulher-aplicando-corretivo-em-bastao-maquiagem-produtos-em-bastao---stick-1629832379430_v2_300x225.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Como beijar bem? Veja 11 dicas para você arrasar com a boca e o que não fazer",
+    "link": "https://www.uol.com.br/universa/noticias/redacao/2023/06/21/como-beijar-bem.htm",
+    "photo": "https://imguol.com/c/entretenimento/a7/2020/03/04/lesbicas-se-beijando-alto-astral-1583357798584_v2_300x225.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Testamos protetor solar viral da L'Oréal: 'não escorre nem deixa resíduos'",
+    "link": "https://www.uol.com.br/guia-de-compras/ultimas-noticias/2026/12/24/testamos-o-protetor-solar-viral-da-loreal-pratico-e-nao-deixa-residuos.htm",
+    "photo": "https://imguol.com/c/guia-de-compras/26/2026/12/17/protetor-solar-expertise-cloud-skin-de-loreal-paris-tem-tecnologia-coreana-1797540291822_v2_300x225.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": false,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Sofrendo com o calorão? Saiba como escolher ar-condicionado para sua casa",
+    "link": "https://www.uol.com.br/guia-de-compras/ultimas-noticias/2026/12/24/onda-de-calor-confira-lista-de-ar-condicionado-para-refrescar.htm",
+    "photo": "https://imguol.com/c/entretenimento/01/2023/11/14/ar-condicionado-crise-climatica-1699974986158_v2_300x225.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": false,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Protege contra chuva: jaqueta e calça impermeáveis para motoboy sai a R$ 99",
+    "link": "https://www.uol.com.br/flash/?c=6b2bca43a59527efdd6022d6",
+    "photo": "https://conteudo.imguol.com.br/c/flash/geral/41/2026/12/23/capa-de-chuva-pioneira-1798032417011_v2_300x225.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": false,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "'Aos 36 anos, descobri um novo sabor após o câncer', diz chef premiada",
+    "link": "https://www.uol.com.br/vivabem/noticias/redacao/2026/12/24/aos-36-anos-descobri-um-novo-sabor-pos-cancer-de-mama-diz-chef-premiada.htm",
+    "photo": "https://imguol.com/c/noticias/1d/2026/12/22/tassia-magalhaes-do-nelita-foi-eleita-a-melhor-chef-da-america-latina-1797965516765_v2_300x225.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": false,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Onda de calor traz alerta vermelho até segunda-feira; veja como se proteger",
+    "link": "https://www.uol.com.br/vivabem/noticias/redacao/2026/12/23/onda-de-calor-traz-alerta-vermelho-ate-segunda-feira-veja-como-se-proteger.ghtm",
+    "photo": "https://imguol.com/c/entretenimento/a7/2026/12/18/insolacao-calor-verao-mulher-com-chapeu-e-oculos-de-sol-1797622150803_v2_300x225.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": false,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Como os médicos irão desobstruir artérias do coração em 2040?",
+    "link": "https://www.uol.com.br/vivabem/noticias/redacao/2026/12/23/como-os-medicos-irao-desobstruir-arterias-do-coracao-em-2040.ghtm",
+    "photo": "https://imguol.com/c/entretenimento/98/2026/12/23/coracao-modelo-de-coracao-em-3d-cardiologia-laboratorio-1798040670177_v2_300x225.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": false,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Que pira é essa de organizar a vida em torno do ciclo menstrual?",
+    "link": "https://www.uol.com.br/flash/?c=6b2aa586b1decb4de3f94388",
+    "photo": "https://conteudo.imguol.com.br/c/flash/geral/bc/2026/12/22/ciclo-menstrual-1797957112681_v2_300x225.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": false,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Sua amiga te odeia e só você não percebeu? Talvez não seja tão simples",
+    "link": "https://www.uol.com.br/flash/?c=6b25696f3f41635bd68d7365",
+    "photo": "https://conteudo.imguol.com.br/c/flash/geral/d2/2026/12/18/sua-amiga-te-odeia-e-so-voce-nao-percebeu-talvez-nao-seja-tao-simples-1797615500530_v2_300x225.png",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": false,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Simpatias de Natal: Márcia Sensitiva ensina 4 rituais para 2027",
+    "link": "https://www.uol.com.br/universa/horoscopo/noticias/redacao/2026/12/22/simpatias-de-natal-marcia-sensitiva-ensina-4-rituais-para-2027.ghtm",
+    "photo": "https://imguol.com/c/entretenimento/1a/2021/07/15/romance-nas-estrelas-any-borges-marcia-fernandes-episodio-1-1626378353149_v2_300x225.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": false,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Sabrina comanda torcida da seleção para Copa: 'Futebol cria memórias'",
+    "link": "https://www.uol.com.br/universa/noticias/redacao/2026/12/21/sabrina-sato-comanda-torcida-da-selecao-feminina-futebol-cria-memorias.ghtm",
+    "photo": "https://imguol.com/c/entretenimento/ab/2026/12/16/sabrina-sato-comanda-a-torcida-durante-a-copa-do-mundo-feminina-1797441348279_v2_300x225.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": false,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Etanol x gasolina: qual combustível vale a pena abastecer no fim de ano",
+    "link": "https://www.uol.com.br/carros/noticias/redacao/2026/12/24/vai-viajar-no-fim-do-ano-veja-onde-abastecer-com-etanol-ou-gasolina.htm",
+    "photo": "https://imguol.com/c/entretenimento/bb/2023/10/27/tanque-cheio-encher-o-tanque-combustivel-gasolina-etanol-posto-enchendo-tanque-carro-1698441131581_v2_300x300.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": false,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Vida offline e sem redes sociais: por que pessoas estão se desconectando",
+    "link": "https://www.uol.com.br/tilt/noticias/redacao/2026/12/24/vida-offline-e-sem-redes-sociais-por-que-pessoas-estao-se-desconectando.ghtm",
+    "photo": "https://imguol.com/c/noticias/a1/2026/10/27/luciana-personagem-1793143101736_v2_450x253.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": false,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Chatbots, vício digital e manipulação entram no radar da ANPD para 2027",
+    "link": "https://www.uol.com.br/tilt/noticias/redacao/2026/12/23/anpd-prioriza-regras-para-ia-generativa-e-design-seguro-de-plataformas-em-2027.ghtm",
+    "photo": "https://imguol.com/c/noticias/07/2026/12/16/homem-interagindo-com-chatbot-de-inteligencia-artificial-em-laptop-1797426368081_v2_300x300.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": false,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Bólido cruza o céu e é avistado no litoral de SP e do RJ",
+    "link": "https://www.uol.com.br/tilt/noticias/redacao/2026/12/23/bolido-cruza-o-ceu-e-e-avistado-no-litoral-de-sp-e-do-rj.ghtm",
+    "photo": "https://imguol.com/c/noticias/e7/2026/12/23/bolido-avistado-ontem-22-de-dezembro-pela-manha-em-praia-do-rio-de-janeiro-1798038900740_v2_300x300.png",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": false,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "5 itens festivos que podem ser barrados se estiverem na sua bagagem de mão",
+    "link": "https://www.uol.com.br/nossa/noticias/redacao/2026/12/24/estes-itens-festivos-sao-proibidos-de-levar-na-bagagem-de-mao-no-fim-de-ano.ghtm",
+    "photo": "https://imguol.com/c/entretenimento/0b/2026/12/22/mulher-no-aeroporto-viagem-natal-1797952903462_v2_450x253.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": false,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "5 destinos imperdíveis no Brasil para curtir o verão",
+    "link": "https://www.uol.com.br/flash/?c=6b21ba8417267a08a649a289",
+    "photo": "https://imguol.com/c/entretenimento/16/2025/11/12/angra-do-reis-mil-km-1762991037908_v2_300x300.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": false,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Polêmico resgate de submarino alemão da Primeira Guerra chega à justiça",
+    "link": "https://www.uol.com.br/nossa/colunas/historias-do-mar/2026/12/23/polemico-resgate-de-submarino-alemao-da-primeira-guerra-chega-a-justica.htm",
+    "photo": "https://imguol.com/c/entretenimento/e2/2026/12/22/polemico-resgate-de-submarino-alemao-da-primeira-guerra-chega-a-justica-1797951700946_v2_300x300.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": true,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Amizade também é compromisso: o que é a anarquia relacional",
+    "link": "https://www.uol.com.br/flash/?c=6b1c3f9e34b665d9cdd101c2",
+    "photo": "https://conteudo.imguol.com.br/c/flash/geral/91/2026/12/11/amizade-sem-hierarquia-1797013685009_v2_300x300.png",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": false,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Não podemos falar do futuro sem olhar para o mar",
+    "link": "https://www.uol.com.br/ecoa/colunas/voz-dos-oceanos/2026/12/20/nao-podemos-falar-do-futuro-sem-olhar-para-o-mar.htm",
+    "photo": "https://imguol.com/c/entretenimento/af/2026/12/18/the-ocean-race-1797623922948_v2_450x253.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": false,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "O que os filmes de Natal têm contra mulheres bem-sucedidas?",
+    "link": "https://www.uol.com.br/flash/?c=6b254137415fd35208728f9f",
+    "photo": "https://conteudo.imguol.com.br/c/flash/geral/ad/2026/12/18/brooke-shields-em-cena-do-filme-um-castelo-para-o-natal-1797604982577_v2_300x300.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": false,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Ex-paquitas desmentem beliscão e admitem 'propina' pra baixinhos da Xuxa",
+    "link": "https://www.uol.com.br/splash/noticias/2026/09/30/juliana-baroni-a-maneira-que-a-gente-conseguia-controlar-as-criancas-era-com-o-presente.ghtm",
+    "photo": "https://imguol.com/c/splash/f6/2026/09/29/o-povo-quer-saber-1790707344906_v2_450x253.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": false,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Gianecchini sobre sua sexualidade: 'Não me coloco em caixinha'",
+    "link": "https://noticias.uol.com.br/ultimas-noticias/redacao/2026/10/29/gianecchini-fala-sobre-sua-sexualidade-nao-me-coloco-em-caixinha.ghtm",
+    "photo": "https://imguol.com/c/galeria/70/2026/10/28/reynaldo-gianecchini-no-alt-tabet-1793209922558_v2_300x300.jpg",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": false,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Segurança e privacidade",
+    "link": "https://sobreuol.noticias.uol.com.br/normas-de-seguranca-e-privacidade.html",
+    "photo": "",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": false,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "UOL Afiliados",
+    "link": "https://afiliados.uol.com.br/index.html?utm_source=home_organic_menu-footer-fixo&utm_medium=home&utm_campaign=home_organic_menu-footer-fixo#",
+    "photo": "",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": false,
+    "is_video": false,
+    "relateds": []
+  },
+  {
+    "title": "Cloud Computing",
+    "link": "https://www.uolhost.uol.com.br/uol-cloud-computing.html?utm_medium=uol.com.br&utm_source=interna&utm_campaign=rodapé_uol&utm_content=link_fixo&utm_term=cloud_computing",
+    "photo": "",
+    "source": "UOL",
+    "is_main": false,
+    "is_carousel": false,
     "is_video": false,
     "relateds": []
   },
@@ -283,16 +1510,6 @@
     ]
   },
   {
-    "title": "Justiça de SP manda chefe dos escrivães do Denarc usar tornozeleira eletrônica",
-    "link": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/24/justica-manda-chefe-dos-escrivaes-do-denarc-usar-tornozeleira-eletronica.htm",
-    "photo": "https://imguol.com/c/noticias/d5/2026/12/23/escrivao-do-denarc-joao-vieira-de-gois-junior-1798057461713_v2_300x225.png",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
     "title": "Corinthians inicia blindagem interna e caça às bruxas contra vazamentos",
     "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/24/corinthians-inicia-blindagem-interna-e-caca-as-bruxas-contra-vazamentos.ghtm",
     "photo": "https://imguol.com/c/esporte/50/2026/12/22/seedorf-e-julio-cesar-iniciaram-movimento-de-blindagem-do-ct-joaquim-grava-ainda-nesta-temporada-1797994678701_v2_300x225.jpg",
@@ -301,35 +1518,6 @@
     "is_carousel": false,
     "is_video": false,
     "relateds": []
-  },
-  {
-    "title": "UOL x AOL: a guerra secreta que derrubou uma gigante americana no Brasil",
-    "link": "https://www.uol.com.br/tilt/noticias/redacao/2026/12/21/welcome-to-vietnam-a-guerra-secreta-que-o-uol-travou-contra-a-aol.htm",
-    "photo": "https://conteudo.imguol.com.br/c/noticias/f3/2026/12/18/2-prime-uol-x-aol-indice-1797626153148_v2_544x682.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "A saga do ex-CEO da Hurb após quebrar e deixar 173 mil processos",
-    "link": "https://economia.uol.com.br/noticias/redacao/2026/12/19/os-321-dias-de-foragido-do-ex-ceo-da-hurb-que-acumula-173-mil-processos.htm",
-    "photo": "https://conteudo.imguol.com.br/c/tab/b9/2026/12/18/prime---hurb-indice-1797617975272_v2_544x682.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": [
-      {
-        "title": "Shiatsu, filme do Facebook: o espírito de startup da Hurb",
-        "link": "https://economia.uol.com.br/noticias/redacao/2026/12/19/shiatsu-stock-option-filme-do-facebook-o-espirito-de-startup-da-hurb.htm"
-      },
-      {
-        "title": "Caso 123milhas enfrenta novas dívidas de R$ 196 mi",
-        "link": "https://economia.uol.com.br/noticias/redacao/2026/12/19/parado-desde-2025-caso-123milhas-enfrenta-novas-dividas-de-r-196-milhoes.ghtm"
-      }
-    ]
   },
   {
     "title": "Carro elétrico mais econômico do Brasil gasta R$ 0,12 por km; veja lista",
@@ -372,76 +1560,6 @@
     "relateds": []
   },
   {
-    "title": "Militares irão rastrear 'voo' do Papai Noel pelo mundo; chegada já teve sequestro",
-    "link": "https://economia.uol.com.br/colunas/todos-a-bordo/2026/12/24/militares-irao-rastrear-voo-do-papai-noel-chegada-ja-teve-sequestro.htm",
-    "photo": "https://imguol.com/c/colunas/c9/2026/12/23/papai-noel-e-o-condutor-do-expresso-polar-em-frente-a-um-caca-f-16-um-dos-modelos-que-podem-interceptar-o-voo-de-treno-do-bom-velhinho-na-noite-de-natal-1797997187266_v2_300x225.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": false,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Rivalidade e apelo levam CBF a optar por Fla x Palmeiras em Brasília",
-    "link": "https://www.uol.com.br/esporte/futebol/colunas/rodrigo-mattos/2026/12/24/rivalidade-e-apelo-levam-cbf-a-optar-por-flamengo-x-palmeiras-em-brasilia.htm",
-    "photo": "",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": false,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Sem verba das bets, COB calcula perda de R$ 200 mi no ciclo olímpico",
-    "link": "https://www.uol.com.br/esporte/ultimas-noticias/2026/12/24/cob-projeta-perda-de-r-200-milhoes-sem-bets-mas-protege-confederacoes.ghtm",
-    "photo": "https://imguol.com/c/esporte/b7/2026/12/17/yane-marques-vice-presidente-do-cob-e-marco-la-porta-presidente-do-cob-1797519328496_v2_300x225.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": false,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Vai passar o Natal no litoral de SP? UOL no Verão tem atividades para você",
-    "link": "https://www.uol.com.br/vivabem/noticias/redacao/2026/12/24/uol-no-verao-em-maresias-tem-esportes-musica-e-lazer.ghtm",
-    "photo": "https://imguol.com/c/entretenimento/77/2026/12/23/uol-no-verao-2027-1798057693485_v2_300x225.png",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": false,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Lula deveria implorar por Marina Silva",
-    "link": "https://www1.folha.uol.com.br/colunas/marilizpereirajorge/2026/12/lula-deveria-implorar-por-marina.shtml",
-    "photo": "https://conteudo.imguol.com.br/c/home/a4/2019/01/03/rio-de-janeiro-rj-brasil-30062017-retrato-da-colunista-mariliz-pereira-jorge-para-o-novo-site-do-jornal-1546546434995_100x100.jpg",
-    "source": "Folha",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Meu filho tem direito a herdar um futuro habitável",
-    "link": "https://www1.folha.uol.com.br/colunas/conrado-hubner-mendes/2026/12/meu-filho-tem-direito-a-herdar-um-futuro-habitavel.shtml",
-    "photo": "https://conteudo.imguol.com.br/c/home/69/2020/03/18/19nov2019---conrado-hubner-mendes-professor-de-direito-constitucional-da-usp-1584554724798_100x100.jpg",
-    "source": "Folha",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Racing abre conversas por Enzo Díaz, que pode rescindir com o São Paulo",
-    "link": "https://www.uol.com.br/esporte/colunas/gabriel-sa/2026/12/23/racing-abre-conversas-por-enzo-diaz-do-sao-paulo-que-pode-rescindir.htm",
-    "photo": "https://conteudo.imguol.com.br/c/home/59/2026/04/28/gabriel-sa-1777397136938_v2_100x100.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
     "title": "Brasil e China, agora sem intermediários nos livros",
     "link": "https://noticias.uol.com.br/colunas/nelson-de-sa/2026/12/23/brasil-e-china-agora-sem-intermediarios-tambem-nos-livros.htm",
     "photo": "https://conteudo.imguol.com.br/c/home/04/2025/09/27/colunista-nelson-de-sa-1758968951517_100x100.jpg",
@@ -462,49 +1580,9 @@
     "relateds": []
   },
   {
-    "title": "2026 foi um ano de extremos",
-    "link": "https://www1.folha.uol.com.br/colunas/martinwolf/2026/12/2026-foi-um-ano-de-extremos.shtml",
-    "photo": "https://conteudo.imguol.com.br/c/home/a1/2015/07/01/martin-wolf-comentarista-chefe-de-economia-no-jornal-ingles-financial-times-1435792092102_100x100.jpg",
-    "source": "Folha",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
     "title": "Incerteza fiscal e inflação tornam persistentes choques que deveriam passar",
     "link": "https://www1.folha.uol.com.br/colunas/solange-srour/2026/12/incerteza-fiscal-e-inflacao-acima-da-meta-tornam-persistentes-choques-que-deveriam-passar.shtml",
     "photo": "https://conteudo.imguol.com.br/c/home/87/2016/01/29/solange-srour-economista-chefe-da-arx-investimentos-e-vencedora-do-premio-bndes-de-economia-2002-e-do-premio-brasil-de-economia-concedido-pelo-cofecon-2003-1454069464267_100x100.jpg",
-    "source": "Folha",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Economia de terceira via",
-    "link": "https://www1.folha.uol.com.br/blogs/claudio-hebdo/2026/12/economia-de-terceira-via.shtml",
-    "photo": "https://conteudo.imguol.com.br/c/home/6c/2022/12/15/claudio-hebdo-1671112940124_100x100.jpg",
-    "source": "Folha",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Você sabe quanto realmente custa cada uma de suas escolhas financeiras?",
-    "link": "https://www1.folha.uol.com.br/blogs/de-grao-em-grao/2026/12/voce-sabe-quanto-realmente-custa-cada-uma-de-suas-escolhas-financeiras.shtml",
-    "photo": "https://conteudo.imguol.com.br/c/home/05/2023/02/01/michael-viriato-1675278301712_100x100.jpg",
-    "source": "Folha",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Um ano de queda de preço no campo, o que pode não ocorrer em 2027",
-    "link": "https://www1.folha.uol.com.br/colunas/vaivem/2026/12/um-ano-de-queda-de-preco-no-campo-o-que-pode-nao-ocorrer-em-2027.shtml",
-    "photo": "https://conteudo.imguol.com.br/c/home/71/2016/08/19/mauro-zafalon-colunista-da-folha-vaivem-das-commodities-1471652898900_100x100.jpg",
     "source": "Folha",
     "is_main": false,
     "is_carousel": true,
@@ -662,46 +1740,6 @@
     "relateds": []
   },
   {
-    "title": "Por que Simone Mendes deu à luz a filha nos EUA?",
-    "link": "https://www.uol.com.br/splash/noticias/2026/12/23/por-que-simone-mendes-deu-a-luz-a-filha-nos-eua.ghtm",
-    "photo": "https://imguol.com/62/2021/02/23/simone-mendes-gravida-de-zaya-1614083394454_v2_300x225.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Como seu carro caindo aos pedaços pode fazer você pagar menos em um zero km",
-    "link": "https://www.uol.com.br/carros/colunas/paula-gama/2026/12/24/reciclagem-entregar-carro-antigo-pode-baratear-a-compra-de-um-zero.htm",
-    "photo": "https://imguol.com/2012/10/04/4out2012---guindaste-levanta-carro-em-ferro-velho-de-espenhain-na-alemanha-1349370897875_900x506.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Dedé Santana mostra antes e depois de procedimento estético",
-    "link": "https://www.uol.com.br/splash/noticias/2026/12/23/aos-90-anos-humorista-mostra-antes-e-depois-de-nova-harmonizacao.ghtm",
-    "photo": "https://imguol.com/c/home/cc/2026/12/23/dede-santana-exibe-antes-e-depois-de-procedimento-1798070554860_300x225.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Poliana Rocha mostra bastidores de procedimento íntimo",
-    "link": "https://www.uol.com.br/splash/noticias/2026/12/23/poliana-rocha-mostra-bastidores-de-procedimento-intimo-e-fala-em-autocuidado.htm",
-    "photo": "https://imguol.com/c/home/0f/2026/12/23/poliana-rocha-comemora-os-50-anos-com-mega-festa-em-goiaania-1798070373957_300x225.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
     "title": "Miss Bumbum revela insegurança: 'Pergunta sobre dieta afeta muito'",
     "link": "https://www.uol.com.br/splash/noticias/2026/12/23/miss-bumbum-mel-breia-relata-impacto-do-lipedema-e-cobrancas-sobre-o-corpo.htm",
     "photo": "https://imguol.com/c/splash/3b/2026/12/21/mel-breia-de-24-anos-tem-chamado-atencao-nas-redes-sociais-desde-que-venceu-o-miss-bumbum-2026-1797854542545_v2_300x225.png",
@@ -732,30 +1770,10 @@
     "relateds": []
   },
   {
-    "title": "5 itens festivos que podem ser barrados se estiverem na sua bagagem de mão",
-    "link": "https://www.uol.com.br/nossa/noticias/redacao/2026/12/24/estes-itens-festivos-sao-proibidos-de-levar-na-bagagem-de-mao-no-fim-de-ano.ghtm",
-    "photo": "https://imguol.com/c/entretenimento/0b/2026/12/22/mulher-no-aeroporto-viagem-natal-1797952903462_v2_300x225.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": false,
-    "is_video": false,
-    "relateds": []
-  },
-  {
     "title": "PIS/Pasep: abono paga R$ 263 mi até dia 30; veja quem pode sacar",
     "link": "https://www1.folha.uol.com.br/mercado/2026/12/trabalhadores-podem-sacar-r-263-mi-do-abono-do-pispasep-ate-dia-30-veja-quem-tem-direito.shtml",
     "photo": "",
     "source": "Folha",
-    "is_main": false,
-    "is_carousel": false,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Tem futebol no Natal? Saiba onde a bola não para nem hoje nem amanhã",
-    "link": "https://www.uol.com.br/esporte/futebol/colunas/rafael-reis/2026/12/24/tem-futebol-no-natal-saiba-onde-a-bola-nao-para-nem-nos-dias-24-e-25.htm",
-    "photo": "https://imguol.com/c/esporte/1a/2026/12/22/raja-casablanc-x-wydad-classico-marroquino-sera-uma-das-atracoes-do-futebol-natalino-1797961603431_v2_300x225.jpg",
-    "source": "UOL",
     "is_main": false,
     "is_carousel": false,
     "is_video": false,
@@ -812,29 +1830,9 @@
     "relateds": []
   },
   {
-    "title": "Vida offline e sem redes sociais: por que mais pessoas estão se desconectando",
-    "link": "https://www.uol.com.br/tilt/noticias/redacao/2026/12/24/vida-offline-e-sem-redes-sociais-por-que-pessoas-estao-se-desconectando.ghtm",
-    "photo": "https://imguol.com/c/noticias/a1/2026/10/27/luciana-personagem-1793143101736_v2_300x225.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": false,
-    "is_video": false,
-    "relateds": []
-  },
-  {
     "title": "'Descoberta do ano': como a IA aprendeu e revolucionou a matemática",
     "link": "https://www.uol.com.br/flash/?c=6b2bfa5b29697d02265bc6a6",
     "photo": "https://imguol.com/c/noticias/c4/2026/09/08/ia-pode-ter-ajudado-a-resolver-problema-historico-da-matematica-em-novo-marco-cientifico-1788887697165_v2_300x225.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": false,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Sofrendo com calorão? Saiba como escolher o ar-condicionado",
-    "link": "https://www.uol.com.br/guia-de-compras/ultimas-noticias/2026/12/24/onda-de-calor-confira-lista-de-ar-condicionado-para-refrescar.htm",
-    "photo": "https://imguol.com/c/entretenimento/01/2023/11/14/ar-condicionado-crise-climatica-1699974986158_v2_300x225.jpg",
     "source": "UOL",
     "is_main": false,
     "is_carousel": false,
@@ -1122,136 +2120,6 @@
     "relateds": []
   },
   {
-    "title": "Furadeira e parafusadeira WAP é ideal para quem é o 'faz-tudo' da casa",
-    "link": "https://www.uol.com.br/guia-de-compras/ultimas-noticias/2026/05/19/furadeira-e-parafusadeira-wap-e-ideal-para-quem-e-o-faz-tudo-da-casa.htm",
-    "photo": "https://imguol.com/c/guia-de-compras/b1/2026/05/15/parafusadeira-e-furadeira-bpf-12k3-wap-1778875006496_v2_300x225.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Air fryers da Philips Walita saem a partir de R$ 339 com cupom do UOL",
-    "link": "https://www.uol.com.br/flash/?c=49b74ef98adbe1aac97cbde71f838d020260519",
-    "photo": "https://imguol.com/c/guia-de-compras/e4/2026/04/24/airfryer-serie-1000-philips-walita-tem-grelha-removivel-e-e-facil-de-limpar-segundo-a-marca-1777038547247_v2_300x225.png",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Projetor, robô aspirador e mais itens estão em oferta na Shopee",
-    "link": "https://www.uol.com.br/guia-de-compras/ultimas-noticias/2026/05/19/dia-de-ofertas-uol-tem-ate-r-2200-em-cupons-na-shopee-confira-produtos.ghtm",
-    "photo": "https://imguol.com/c/guia-de-compras/c7/2026/05/19/projetor-hy300-4k-ultra-hd-1779206542573_v2_300x225.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Tênis de corrida sai por menos de R$ 270 com cupom do UOL",
-    "link": "https://www.uol.com.br/guia-de-compras/ultimas-noticias/2026/05/19/dia-de-ofertas-uol-tem-tenis-de-corrida-por-menos-de-r-300-com-cupom.ghtm",
-    "photo": "https://imguol.com/c/guia-de-compras/eb/2026/05/19/tenis-estao-oferta-na-netshoes-hoje-com-cupons-exclusivos-do-uol-1779196942611_v2_300x225.png",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Fatores genéticos podem influenciar nos problemas respiratórios?",
-    "link": "https://www.uol.com.br/play/videos/vivabem/2023/06/21/fatores-geneticos-influenciam-nos-problemas-respiratorios.htm",
-    "photo": "https://imguol.com/c/parceiros/f6/2023/01/26/infogripe-aponta-interrupcao-de-crescimento-de-casos-por-virus-sincicial-respiratorio-1674761009666_v2_300x225.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Pesquisa descobre 'gene da ansiedade' em camundongos e como desativá-lo",
-    "link": "https://www.uol.com.br/vivabem/noticias/deutsche-welle/2023/06/21/pesquisa-descobre-gene-da-ansiedade-e-como-desativa-lo.htm",
-    "photo": "https://imguol.com/c/entretenimento/48/2021/11/09/roer-unha-ansiedade-nervosismo-1636490143491_v2_300x225.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Grávida pode pintar cabelo? Veja opinião de médicos e escolha produto ideal",
-    "link": "https://www.uol.com.br/vivabem/noticias/redacao/2023/06/24/afinal-a-mulher-pode-ou-nao-pintar-cabelo-durante-gravidez-entenda.htm",
-    "photo": "https://imguol.com/c/tab/a7/2022/04/12/mulher-gravida-1649787924888_v2_300x225.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Osteomielite: o que é infecção rara que fez atriz perder parte da coluna",
-    "link": "https://www.uol.com.br/vivabem/noticias/redacao/2023/06/18/osteomielite-o-que-e-infeccao-que-fez-atriz-perder-parte-da-coluna.htm",
-    "photo": "https://imguol.com/c/entretenimento/1a/2023/06/17/estrela-de-reality-show-da-netflix-amanza-smith-1687047981068_v2_300x225.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Bateu a crise? Olhe para a missão de vida do seu signo e ache respostas",
-    "link": "https://www.uol.com.br/universa/horoscopo/noticias/redacao/2023/08/12/a-missao-de-vida-de-cada-signo-gemeos-e-comunicar-capricornio-concretizar.htm",
-    "photo": "https://imguol.com/c/parceiros/14/2019/08/15/quando-se-trata-de-realizacao-no-trabalho-a-forma-como-voce-pensa-sobre-a-sua-funcao-e-a-chave-de-tudo-1565842276008_v2_300x225.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Numerologia: o que o mês do nascimento revela sobre você no amor e sexo",
-    "link": "https://www.uol.com.br/universa/horoscopo/noticias/redacao/2023/06/24/o-mes-em-que-voce-nasceu-da-pistas-sobre-o-amor-e-o-sexo-na-sua-vida.htm",
-    "photo": "https://imguol.com/c/entretenimento/b9/2023/04/17/casal-fazendo-sexo-1681765255031_v2_300x225.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Disfarça olheiras e espinhas: aprenda a usar o corretivo e como escolher",
-    "link": "https://www.uol.com.br/universa/noticias/redacao/2023/06/23/maquiagem-corretivo-como-aplicar-e-escolher-cor.htm",
-    "photo": "https://imguol.com/c/entretenimento/10/2021/08/24/mulher-aplicando-corretivo-em-bastao-maquiagem-produtos-em-bastao---stick-1629832379430_v2_300x225.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Como beijar bem? Veja 11 dicas para você arrasar com a boca e o que não fazer",
-    "link": "https://www.uol.com.br/universa/noticias/redacao/2023/06/21/como-beijar-bem.htm",
-    "photo": "https://imguol.com/c/entretenimento/a7/2020/03/04/lesbicas-se-beijando-alto-astral-1583357798584_v2_300x225.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Protege contra chuva: jaqueta e calça impermeáveis para motoboy sai a R$ 99",
-    "link": "https://www.uol.com.br/flash/?c=6b2bca43a59527efdd6022d6",
-    "photo": "https://conteudo.imguol.com.br/c/flash/geral/41/2026/12/23/capa-de-chuva-pioneira-1798032417011_v2_300x225.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": false,
-    "is_video": false,
-    "relateds": []
-  },
-  {
     "title": "'Confortáveis e macias': kit com 3 camisetas básicas por R$ 63 vale a pena?",
     "link": "https://www.uol.com.br/guia-de-compras/ultimas-noticias/2026/12/23/para-academia-trabalho-e-mais-kit-com-3-camisetas-basicas-sai-por-r-45.ghtm",
     "photo": "https://imguol.com/c/guia-de-compras/1b/2026/12/17/camisetas-da-trw-prometem-conforto-e-durabilidade-1797507938477_v2_300x225.png",
@@ -1265,196 +2133,6 @@
     "title": "Testamos: creme The Ordinary 'levanta' pálpebras e bolsas abaixo dos olhos",
     "link": "https://www.uol.com.br/guia-de-compras/ultimas-noticias/2026/12/23/testei-creme-para-area-dos-olhos-da-the-ordinary-que-promete-efeito-lifting.htm",
     "photo": "https://imguol.com/c/guia-de-compras/3a/2026/12/17/creme-para-os-olhos-lacto-pdrn-da-the-ordinary-traz-sensacao-de-firmeza-e-hidratacao-para-a-pele-1797545969196_v2_300x225.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": false,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "'Aos 36 anos, descobri um novo sabor após o câncer', diz chef premiada",
-    "link": "https://www.uol.com.br/vivabem/noticias/redacao/2026/12/24/aos-36-anos-descobri-um-novo-sabor-pos-cancer-de-mama-diz-chef-premiada.htm",
-    "photo": "https://imguol.com/c/noticias/1d/2026/12/22/tassia-magalhaes-do-nelita-foi-eleita-a-melhor-chef-da-america-latina-1797965516765_v2_300x225.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": false,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Onda de calor traz alerta vermelho até segunda-feira; veja como se proteger",
-    "link": "https://www.uol.com.br/vivabem/noticias/redacao/2026/12/23/onda-de-calor-traz-alerta-vermelho-ate-segunda-feira-veja-como-se-proteger.ghtm",
-    "photo": "https://imguol.com/c/entretenimento/a7/2026/12/18/insolacao-calor-verao-mulher-com-chapeu-e-oculos-de-sol-1797622150803_v2_300x225.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": false,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Como os médicos irão desobstruir artérias do coração em 2040?",
-    "link": "https://www.uol.com.br/vivabem/noticias/redacao/2026/12/23/como-os-medicos-irao-desobstruir-arterias-do-coracao-em-2040.ghtm",
-    "photo": "https://imguol.com/c/entretenimento/98/2026/12/23/coracao-modelo-de-coracao-em-3d-cardiologia-laboratorio-1798040670177_v2_300x225.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": false,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Que pira é essa de organizar a vida em torno do ciclo menstrual?",
-    "link": "https://www.uol.com.br/flash/?c=6b2aa586b1decb4de3f94388",
-    "photo": "https://conteudo.imguol.com.br/c/flash/geral/bc/2026/12/22/ciclo-menstrual-1797957112681_v2_300x225.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": false,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Sua amiga te odeia e só você não percebeu? Talvez não seja tão simples",
-    "link": "https://www.uol.com.br/flash/?c=6b25696f3f41635bd68d7365",
-    "photo": "https://conteudo.imguol.com.br/c/flash/geral/d2/2026/12/18/sua-amiga-te-odeia-e-so-voce-nao-percebeu-talvez-nao-seja-tao-simples-1797615500530_v2_300x225.png",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": false,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Simpatias de Natal: Márcia Sensitiva ensina 4 rituais para 2027",
-    "link": "https://www.uol.com.br/universa/horoscopo/noticias/redacao/2026/12/22/simpatias-de-natal-marcia-sensitiva-ensina-4-rituais-para-2027.ghtm",
-    "photo": "https://imguol.com/c/entretenimento/1a/2021/07/15/romance-nas-estrelas-any-borges-marcia-fernandes-episodio-1-1626378353149_v2_300x225.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": false,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Sabrina comanda torcida da seleção para Copa: 'Futebol cria memórias'",
-    "link": "https://www.uol.com.br/universa/noticias/redacao/2026/12/21/sabrina-sato-comanda-torcida-da-selecao-feminina-futebol-cria-memorias.ghtm",
-    "photo": "https://imguol.com/c/entretenimento/ab/2026/12/16/sabrina-sato-comanda-a-torcida-durante-a-copa-do-mundo-feminina-1797441348279_v2_300x225.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": false,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Chatbots, vício digital e manipulação entram no radar da ANPD para 2027",
-    "link": "https://www.uol.com.br/tilt/noticias/redacao/2026/12/23/anpd-prioriza-regras-para-ia-generativa-e-design-seguro-de-plataformas-em-2027.ghtm",
-    "photo": "https://imguol.com/c/noticias/07/2026/12/16/homem-interagindo-com-chatbot-de-inteligencia-artificial-em-laptop-1797426368081_v2_300x300.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": false,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Bólido cruza o céu e é avistado no litoral de SP e do RJ",
-    "link": "https://www.uol.com.br/tilt/noticias/redacao/2026/12/23/bolido-cruza-o-ceu-e-e-avistado-no-litoral-de-sp-e-do-rj.ghtm",
-    "photo": "https://imguol.com/c/noticias/e7/2026/12/23/bolido-avistado-ontem-22-de-dezembro-pela-manha-em-praia-do-rio-de-janeiro-1798038900740_v2_300x300.png",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": false,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "5 destinos imperdíveis no Brasil para curtir o verão",
-    "link": "https://www.uol.com.br/flash/?c=6b21ba8417267a08a649a289",
-    "photo": "https://imguol.com/c/entretenimento/16/2025/11/12/angra-do-reis-mil-km-1762991037908_v2_300x300.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": false,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Polêmico resgate de submarino alemão da Primeira Guerra chega à justiça",
-    "link": "https://www.uol.com.br/nossa/colunas/historias-do-mar/2026/12/23/polemico-resgate-de-submarino-alemao-da-primeira-guerra-chega-a-justica.htm",
-    "photo": "https://imguol.com/c/entretenimento/e2/2026/12/22/polemico-resgate-de-submarino-alemao-da-primeira-guerra-chega-a-justica-1797951700946_v2_300x300.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Amizade também é compromisso: o que é a anarquia relacional",
-    "link": "https://www.uol.com.br/flash/?c=6b1c3f9e34b665d9cdd101c2",
-    "photo": "https://conteudo.imguol.com.br/c/flash/geral/91/2026/12/11/amizade-sem-hierarquia-1797013685009_v2_300x300.png",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": false,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Não podemos falar do futuro sem olhar para o mar",
-    "link": "https://www.uol.com.br/ecoa/colunas/voz-dos-oceanos/2026/12/20/nao-podemos-falar-do-futuro-sem-olhar-para-o-mar.htm",
-    "photo": "https://imguol.com/c/entretenimento/af/2026/12/18/the-ocean-race-1797623922948_v2_450x253.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": false,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "O que os filmes de Natal têm contra mulheres bem-sucedidas?",
-    "link": "https://www.uol.com.br/flash/?c=6b254137415fd35208728f9f",
-    "photo": "https://conteudo.imguol.com.br/c/flash/geral/ad/2026/12/18/brooke-shields-em-cena-do-filme-um-castelo-para-o-natal-1797604982577_v2_300x300.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": false,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Ex-paquitas desmentem beliscão e admitem 'propina' pra baixinhos da Xuxa",
-    "link": "https://www.uol.com.br/splash/noticias/2026/09/30/juliana-baroni-a-maneira-que-a-gente-conseguia-controlar-as-criancas-era-com-o-presente.ghtm",
-    "photo": "https://imguol.com/c/splash/f6/2026/09/29/o-povo-quer-saber-1790707344906_v2_450x253.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": false,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Gianecchini sobre sua sexualidade: 'Não me coloco em caixinha'",
-    "link": "https://noticias.uol.com.br/ultimas-noticias/redacao/2026/10/29/gianecchini-fala-sobre-sua-sexualidade-nao-me-coloco-em-caixinha.ghtm",
-    "photo": "https://imguol.com/c/galeria/70/2026/10/28/reynaldo-gianecchini-no-alt-tabet-1793209922558_v2_300x300.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": false,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Segurança e privacidade",
-    "link": "https://sobreuol.noticias.uol.com.br/normas-de-seguranca-e-privacidade.html",
-    "photo": "",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": false,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "UOL Afiliados",
-    "link": "https://afiliados.uol.com.br/index.html?utm_source=home_organic_menu-footer-fixo&utm_medium=home&utm_campaign=home_organic_menu-footer-fixo#",
-    "photo": "",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": false,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Cloud Computing",
-    "link": "https://www.uolhost.uol.com.br/uol-cloud-computing.html?utm_medium=uol.com.br&utm_source=interna&utm_campaign=rodapé_uol&utm_content=link_fixo&utm_term=cloud_computing",
-    "photo": "",
     "source": "UOL",
     "is_main": false,
     "is_carousel": false,
@@ -1909,16 +2587,6 @@
     "source": "UOL",
     "is_main": false,
     "is_carousel": false,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Cerveja Heineken está com 16% off; aperitivo Ramazzotti Rosato sai a R$ 40",
-    "link": "https://www.uol.com.br/guia-de-compras/ao-vivo/2025/06/18/monitor-de-ofertas-uol.htm",
-    "photo": "https://imguol.com/c/guia-de-compras/c9/2026/11/23/heineken-cerveja-sleek-lata-350ml-pack-12-unidades-1795446868478_v2_150x112.png",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": true,
     "is_video": false,
     "relateds": []
   },
@@ -4654,650 +5322,5 @@
         "link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/22/flavio-chama-de-absurdo-acao-do-tse-sobre-onibus-em-salvador.ghtm"
       }
     ]
-  },
-  {
-    "title": "Bolo queimado e ajudante chamado Toni: conheça a lenda por trás do panetone",
-    "link": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/22/um-bolo-queimado-deu-origem-ao-panetone-conheca-a-historia.ghtm",
-    "photo": "https://imguol.com/c/splash/4f/2026/12/21/panetone-1797877581562_v2_300x300.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Com parças, veteranos e Neymar, Santos vira a 2ª força de SP, diz Arnaldo",
-    "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/22/neymar-parcas-e-veteranos-santos-e-a-segunda-forca-de-sp-diz-arnaldo.ghtm",
-    "photo": "https://imguol.com/c/esporte/8d/2026/11/29/neymar-celebra-gol-em-vitoria-x-santos-jogo-do-brasileirao-1795985315719_v2_300x225.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": false,
-    "is_video": false,
-    "relateds": [
-      {
-        "title": "PVC: 'Vingadores' precisam ganhar o Paulista",
-        "link": "https://www.uol.com.br/esporte/colunas/pvc/2026/12/22/santos-renova-com-neymar-e-vingadores-precisam-devolver-titulo-de-campeao.htm"
-      }
-    ]
-  },
-  {
-    "title": "Justiça argentina condena equipe médica de Maradona por homicídio",
-    "link": "https://www1.folha.uol.com.br/esporte/2026/12/justica-argentina-condena-equipe-medica-de-maradona-por-homicidio.shtml",
-    "photo": "https://imguol.com/c/home/93/2026/12/22/leopoldo-luque-1797955823612_300x225.jpg",
-    "source": "Folha",
-    "is_main": false,
-    "is_carousel": false,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Avião usado pelo PCC para tráfico de cocaína foi interceptado pela FAB, diz MP-SP",
-    "link": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/22/aviao-usado-por-pcc-para-trafico-de-cocaina-foi-interceptado-pela-fab-diz-mp.htm",
-    "photo": "",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": false,
-    "is_video": false,
-    "relateds": [
-      {
-        "title": "Braço direito de Marcola é alvo do MP mesmo preso",
-        "link": "https://noticias.uol.com.br/colunas/josmar-jozino/2026/12/22/fuminho-braco-direito-de-marcola-e-alvo-de-operacao-policial-mesmo-preso.htm"
-      }
-    ]
-  },
-  {
-    "title": "De Tite a Dorival: veja 10 treinadores livres no mercado da bola",
-    "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/22/veja-dez-treinadores-que-ainda-estao-no-mercado-da-bola.ghtm",
-    "photo": "https://imguol.com/c/esporte/d2/2026/11/18/tite-tecnico-do-botafogo-durante-partida-contra-o-corinthians-1795049076826_v2_300x225.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": false,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Botafogo pode reunir Rodrigo Caetano e Dorival em nova missão na Série B",
-    "link": "https://www.uol.com.br/esporte/colunas/joanna-de-assis/2026/12/21/botafogo-pode-reunir-rodrigo-caetano-e-dorival-em-nova-missao-na-serie-b.htm",
-    "photo": "https://conteudo.imguol.com.br/c/home/81/2026/10/07/joanna-de-assis-colunista-do-uol-1791375701135_v2_100x100.png",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Mulheres se fazem belas, homens se bastam",
-    "link": "https://www1.folha.uol.com.br/colunas/vera-iaconelli/2026/12/mulheres-se-fazem-belas-homens-se-bastam.shtml",
-    "photo": "https://conteudo.imguol.com.br/c/home/72/2019/03/26/colunista-da-folha-vera-iaconelli-1553637164544_100x100.jpg",
-    "source": "Folha",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Soberania na nuvem buscada pelo Brasil não ameaça a Amazon, diz diretor",
-    "link": "https://www.uol.com.br/tilt/colunas/helton-simoes-gomes/2026/12/21/soberania-na-nuvem-buscada-pelo-brasil-nao-ameaca-a-amazon-diz-diretor.htm",
-    "photo": "https://conteudo.imguol.com.br/62/2020/10/02/helton-gomes-autor-1601662516272_100x100.png",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "A questão não é se a IA sabe escrever, mas o que será literatura depois da IA",
-    "link": "https://www1.folha.uol.com.br/colunas/joaopereiracoutinho/2026/12/a-questao-nao-e-se-a-ia-sabe-escrever-mas-o-que-sera-literatura-depois-da-ia.shtml",
-    "photo": "https://conteudo.imguol.com.br/c/home/a0/2020/10/26/jp-coutinho-1603740879986_100x100.jpg",
-    "source": "Folha",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Sempre irei homenagear um gênio que amo: feliz Natal, Gerson",
-    "link": "https://www.uol.com.br/esporte/futebol/colunas/casagrande/2026/12/21/sempre-irei-homenagear-um-genio-que-amo-feliz-natal-gerson.htm",
-    "photo": "https://conteudo.imguol.com.br/c/home/e3/2022/07/18/walter-casagrande-junior-1658138987222_v2_100x100.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Fernanda Montenegro medita sobre a própria morte em novo filme",
-    "link": "https://f5.folha.uol.com.br/colunistas/thiagostivaletti/2026/12/fernanda-montenegro-medita-sobre-a-propria-morte-em-novo-filme.shtml",
-    "photo": "https://conteudo.imguol.com.br/c/home/cb/2022/07/01/thiago-stivaletti---150-1656674412774_v2_100x100.jpg",
-    "source": "Folha",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Lula convida vice-presidente argentina para posse em meio a crise com Milei",
-    "link": "https://noticias.uol.com.br/colunas/janaina-figueiredo/2026/12/21/lula-convida-vice-presidente-argentina-para-posse-em-meio-a-crise-com-milei.htm",
-    "photo": "https://conteudo.imguol.com.br/5d/2026/04/30/janaina-figueiredo-header-1777580898041_100x100.png",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": [
-      {
-        "title": "Posse tem 26 chefes de Estado e de governo com presença confirmada",
-        "link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/21/posse-lula-26-chefes-de-estado-e-de-governo-estao-confirmados-na-cerimonia.ghtm"
-      }
-    ]
-  },
-  {
-    "title": "'Por que comigo?' era o pensamento que eu tinha por não poder beber",
-    "link": "https://www1.folha.uol.com.br/blogs/vida-de-alcoolatra/2026/12/por-que-comigo-era-o-pensamento-que-eu-tinha-por-nao-poder-beber.shtml",
-    "photo": "https://conteudo.imguol.com.br/c/home/a7/2023/06/27/vida-de-alcoolatra-1687868915936_100x100.jpg",
-    "source": "Folha",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Endrick, Lewandowski e mais: quem pode mudar de time no exterior em janeiro",
-    "link": "https://www.uol.com.br/esporte/futebol/colunas/rafael-reis/2026/12/21/endrick-lewandowski-e-mais-quem-pode-mudar-de-time-no-exterior-em-janeiro.htm",
-    "photo": "https://conteudo.imguol.com.br/c/home/8a/2026/01/07/rafael-reis---colunista---janeiro2026-1767819644398_v2_100x100.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Perdeu peso e ganhou tristeza?",
-    "link": "https://www1.folha.uol.com.br/colunas/papo-de-responsa/2026/12/perdeu-peso-e-ganhou-tristeza.shtml",
-    "photo": "https://f.i.uol.com.br/fotografia/2022/05/20/16530774416287f5c1bffa1_1653077441_1x1_th.jpg",
-    "source": "Folha",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Intervenção em Cuba seria nova violação ao direito internacional",
-    "link": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/21/josias-intervencao-em-cuba-seria-nova-violacao-ao-direito-internacional.ghtm",
-    "photo": "https://conteudo.imguol.com.br/c/home/c0/2019/04/01/josias-de-souza-1554165233531_100x100.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Como as redes reagiram aos novos ministros de Lula",
-    "link": "https://www1.folha.uol.com.br/colunas/encaminhado-com-frequencia/2026/12/como-as-redes-reagiram-aos-novos-ministros-de-lula.shtml",
-    "photo": "https://conteudo.imguol.com.br/c/home/5c/2024/03/25/encaminhado-com-frequencia-1711377297677_100x100.jpg",
-    "source": "Folha",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Palmeiras levanta a taça que faltava e decreta o fim de um ano arrebatador",
-    "link": "https://www.uol.com.br/esporte/colunas/milly-lacombe/2026/12/20/palmeiras-levanta-a-taca-que-faltava-e-decreta-o-fim-de-um-ano-arrebatador.htm",
-    "photo": "https://conteudo.imguol.com.br/03/2021/01/29/milly-lacombe-autor-2-1611928982961_100x100.png",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Como a IA pode avançar tão rápido e mudar tão pouco?",
-    "link": "https://www1.folha.uol.com.br/colunas/ezra-klein/2026/12/como-a-ia-pode-avancar-tao-rapido-e-mudar-tao-pouco.shtml",
-    "photo": "https://conteudo.imguol.com.br/c/home/f8/2023/02/01/ezra-klein-1675278784366_100x100.jpg",
-    "source": "Folha",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "A inconveniência dos outros",
-    "link": "https://educacao.uol.com.br/colunas/alexandre-schneider/2026/12/21/a-inconveniencia-dos-outros.htm",
-    "photo": "https://conteudo.imguol.com.br/5a/2026/12/07/alexandre-schneider-autor-1796660631053_100x100.png",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Não há solução mágica para áreas alagadas, mas falta decisão política",
-    "link": "https://www1.folha.uol.com.br/colunas/bianca-santana/2026/12/nao-ha-solucao-magica-para-areas-alagadas-mas-ha-conhecimento-cientifico-e-falta-decisao-politica.shtml",
-    "photo": "https://conteudo.imguol.com.br/c/home/3c/2020/05/26/bianca-santana---150-1590498470926_100x100.jpg",
-    "source": "Folha",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Para governo Lula, é desinformação dizer que PL da IA foi debatido em horas",
-    "link": "https://noticias.uol.com.br/colunas/leonardo-sakamoto/2026/12/21/dizer-que-pl-da-ia-foi-debatido-em-horas-e-desinformacao-diz-governo-lula.htm",
-    "photo": "https://conteudo.imguol.com.br/c/home/1e/2026/01/07/leonardo-sakamoto---colunista-1767818290321_v2_100x100.png",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "O acesso ao sagrado pode ser destruído quando tudo é acessível à razão",
-    "link": "https://www1.folha.uol.com.br/colunas/luizfelipeponde/2026/12/o-acesso-ao-sagrado-pode-ser-destruido-quando-tudo-e-acessivel-a-razao.shtml",
-    "photo": "https://conteudo.imguol.com.br/c/home/f5/2020/06/22/luiz-felipe-ponde-1592875961816_100x100.jpg",
-    "source": "Folha",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "E não deixeis a IA cair em tentação",
-    "link": "https://www1.folha.uol.com.br/colunas/ronaldolemos/2026/12/e-nao-deixeis-a-ia-cair-em-tentacao.shtml",
-    "photo": "https://conteudo.imguol.com.br/c/home/fd/2019/01/21/ronaldo-lemos-colunista-da-folha-1548080999599_100x100.jpg",
-    "source": "Folha",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Grupo da Dinamarca investe R$ 20 milhões no Serrano FC, do Rio de Janeiro",
-    "link": "https://www.uol.com.br/esporte/colunas/danilo-lavieri/2026/12/21/grupo-da-dinamarca-investe-r-20-milhoes-no-serrano-fc-do-rio-de-janeiro.htm",
-    "photo": "https://conteudo.imguol.com.br/aa/2020/09/22/danilo-lavieri-share-1600783945672_100x100.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Tempestades, bancos e governos alertam para dependência digital",
-    "link": "https://www1.folha.uol.com.br/colunas/marcos-de-vasconcellos/2026/12/tempestades-bancos-e-governos-alertam-para-dependencia-digital.shtml",
-    "photo": "https://conteudo.imguol.com.br/c/home/91/2021/05/18/blogueiro-da-folha-marcos-de-vasconcellos-1621360377154_100x100.jpg",
-    "source": "Folha",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Justiça barra recurso de Cupertino contra condenação pela morte de ator",
-    "link": "https://noticias.uol.com.br/colunas/rogerio-gentile/2026/12/21/justica-barra-recurso-de-cupertino-contra-condenacao-pela-morte-de-ator.htm",
-    "photo": "https://conteudo.imguol.com.br/3c/2021/03/16/rogerio-gentile-2-150-1615905616342_100x100.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "República das bananas com aval do TSE",
-    "link": "https://www1.folha.uol.com.br/colunas/lygia-maria/2026/12/republica-das-bananas-com-aval-do-tse.shtml",
-    "photo": "https://conteudo.imguol.com.br/c/home/b6/2022/04/17/lygia-maria-1650226905793_100x100.jpg",
-    "source": "Folha",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Papai Noel de vermelho é invenção da Coca-Cola? Conheça a história",
-    "link": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/21/foi-a-coca-cola-que-inventou-o-papai-noel-vermelho.ghtm",
-    "photo": "https://imguol.com/c/entretenimento/96/2025/12/22/papai-noel-coca-cola-1766432193638_v2_300x300.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Homem morre após briga com colega em confraternização de empresa em SP",
-    "link": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/21/homem-morre-apos-briga-com-colega-em-confraternizacao-de-empresa-em-sp.ghtm",
-    "photo": "https://imguol.com/c/noticias/38/2026/12/21/dois-homens-brigam-durante-confraternizacao-de-empresa-1797893558919_v2_300x225.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Juliette cai em aula de surfe na lua de mel: 'Me lasquei'",
-    "link": "https://www.uol.com.br/splash/noticias/2026/12/21/juliette-cai-em-aula-de-surfe-na-lua-de-mel-e-mostra-curativo.ghtm",
-    "photo": "https://imguol.com/c/entretenimento/17/2026/12/21/juliette-mostra-registros-da-lua-de-mel-nas-maldivas-1797878573256_v2_300x225.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Sabrina Sato faz último ultrassom antes do nascimento do filho",
-    "link": "https://www.uol.com.br/splash/noticias/2026/12/21/sabrina-sato-faz-ultimo-ultrassom.ghtm",
-    "photo": "https://imguol.com/c/splash/9d/2026/07/23/sabrina-sato-e-nicolas-prattes-1784858813243_v2_300x225.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Por que Jim Carrey quis devolver R$ 37 mi para desistir de 'O Grinch'",
-    "link": "https://www.uol.com.br/splash/noticias/2026/12/22/por-que-jim-carrey-quase-desistiu-de-interpretar-o-grinch.ghtm",
-    "photo": "https://imguol.com/c/blogs/24/2018/12/27/o-grinch-1545891024143_v2_300x225.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": false,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Nvidia desaba 5% com lei de exportações de chips para China e pesa em Nova York",
-    "link": "https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/22/nvidia-desaba-5-com-lei-de-exportacoes-de-chips-para-china-e-pesa-em-ny.ghtm",
-    "photo": "",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": false,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "'Tempestade perfeita': o risco ainda pouco mapeado do mau uso de canetas emagrecedoras",
-    "link": "https://www.uol.com.br/flash/?c=6b25b518d80fed013314812c",
-    "photo": "https://imguol.com/c/entretenimento/f6/2026/07/22/canetas-emagrecedoras-e-comida-1784732775664_v2_300x225.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": false,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "O plano dos EUA de substituir controladores de tráfego aéreo por IA",
-    "link": "https://www.uol.com.br/tilt/colunas/iagora/2026/12/22/o-plano-dos-eua-de-substituir-controladores-de-trafego-aereo-por-ia.ghtm",
-    "photo": "https://imguol.com/c/noticias/ff/2026/12/21/eua-avaliam-substituir-controladores-de-trafego-aereo-por-ia-1797870907035_v2_300x225.png",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": false,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Governo quer exportar energia solar e eólica para reduzir cortes de geração",
-    "link": "https://megawhat.uol.com.br/noticias/governo-quer-exportar-energia-solar-e-eolica-para-reduzir-cortes-de-geracao/",
-    "photo": "",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": false,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Viralizou: pistola de massagem pode causar AVC? Entenda o risco",
-    "link": "https://www.uol.com.br/vivabem/noticias/redacao/2026/12/22/viralizou-pistola-de-massagem-pode-causar-avc-entenda-o-risco.htm",
-    "photo": "https://imguol.com/c/noticias/22/2025/03/06/pistola-massageadora-recarregavel-1741291521904_v2_300x225.png",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": false,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Mourinho deixa Vini no banco e 'mata' Real brasileiro após 13 anos",
-    "link": "https://www.uol.com.br/esporte/futebol/colunas/rafael-reis/2026/12/22/com-vini-no-banco-mourinho-monta-real-madrid-menos-brasileiro-em-13-anos.htm",
-    "photo": "https://imguol.com/c/esporte/e5/2026/12/09/vini-jr-nao-saiu-do-banco-de-reservas-na-partida-entre-arsenal-x-real-madrid-pela-liga-dos-campeoes-1796863314619_v2_300x225.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": false,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Literatura brasileira: cinco destaques entre minhas leituras em 2026",
-    "link": "https://www.uol.com.br/flash/?c=6b22934734b6653760d108b9",
-    "photo": "https://imguol.com/c/splash/13/2026/12/14/leitura-quadro-de-almeida-junior-1797257274939_v2_300x225.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": false,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Os 'desengajados' que preferem um 'detox' de metas no Ano Novo",
-    "link": "https://www.uol.com.br/vida/noticias/redacao/2026/12/22/quem-sao-os-desengajados-que-preferem-um-detox-de-metas-no-ano-novo.htm",
-    "photo": "https://imguol.com/c/noticias/d9/2026/12/16/lista-de-desejos-riscada-1797454462199_v2_300x225.png",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": false,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Palmeiras vê brecha no Fluminense e monitora dupla como plano B a Danilo",
-    "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/22/palmeiras-ve-brecha-no-fluminense-e-monitora-dupla-como-plano-b-a-danilo.ghtm",
-    "photo": "https://imguol.com/c/esporte/b4/2026/11/19/jogadores-do-fluminense-comemoram-gol-de-hercules-sobre-o-sao-paulo-1795140532336_v2_450x337.jpg",
-    "source": "UOL",
-    "is_main": true,
-    "is_carousel": false,
-    "is_video": false,
-    "relateds": [
-      {
-        "title": "Marlon Freitas é melhor volante do ano, e Pulgar e Martinelli fecham pódio",
-        "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/22/pesquisao-uol-melhor-volante.ghtm"
-      }
-    ]
-  },
-  {
-    "title": "Alysson ofusca Estêvão, e Aston Villa vence o Chelsea com um a menos",
-    "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/21/chelsea-x-aston-villa-como-foi-jogo-premier-league.ghtm",
-    "photo": "https://imguol.com/c/noticias/b7/2026/12/05/estevao-do-chelsea-comemora-apos-partida-contra-o-liverpool-5-de-dezembro-de-2026action-images-via-reutersandrew-boyers-1796487351512_v2_300x300.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": [
-      {
-        "title": "Técnico do Aston Villa diz que pediu desculpas a João Gomes após expulsão",
-        "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/21/tecnico-aston-villa-pediu-desculpas-joao-gomes-expulsao-chelsea.ghtm"
-      }
-    ]
-  },
-  {
-    "title": "Sem o astro Wembanyama, Spurs vencem Bucks por 118 a 103 na NBA",
-    "link": "https://www.uol.com.br/esporte/ultimas-noticias/2026/12/22/sem-wembanyama-spurs-vencem-bucks-por-118-a-103-na-nba.ghtm",
-    "photo": "https://imguol.com/c/esporte/71/2026/12/22/san-antonio-spurs-venceu-o-milwaukee-bucks-pela-nba-1797939317571_v2_300x300.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Santos vota nova composição do conselho em teste de força para Teixeira",
-    "link": "https://www.uol.com.br/esporte/colunas/bruno-lima/2026/12/22/santos-vota-nova-mesa-do-conselho-deliberativo-nesta-terca-feira.htm",
-    "photo": "https://imguol.com/c/esporte/60/2026/05/11/reuniao-do-conselho-deliberativo-do-santos-1778538349715_v2_300x225.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": false,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Vitinho entra na mira do Atlético-MG, apesar de ter contrato até 2030 com Internacional",
-    "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/22/atletico-mg-abre-conversas-por-vitinho-do-internacional.ghtm",
-    "photo": "https://imguol.com/c/esporte/74/2026/08/22/vitinho-do-inter-e-renan-lodi-do-galo-disputam-a-bola-pelo-campeonato-brasileiro-1787439822517_v2_300x225.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": false,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Roubo de bola no último lance garante vitória dos Lakers por 1 ponto sobre os Pacers",
-    "link": "https://www.uol.com.br/esporte/ultimas-noticias/2026/12/22/roubo-de-bola-no-ultimo-lance-garante-vitoria-dos-lakers-por-1-ponto.ghtm",
-    "photo": "https://imguol.com/c/esporte/eb/2026/12/22/jake-laravia-e-doncic-comemoram-vitoria-do-lakers-sobre-o-pacers-pela-nba-1797939649062_v2_300x225.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": false,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Após acordo, Camilla Orlando deixa comando da seleção brasileira feminina sub-20",
-    "link": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/22/camilla-orlando-nao-e-mais-treinadora-da-selecao-feminina-sub-20.ghtm",
-    "photo": "https://imguol.com/c/esporte/18/2026/11/17/camilla-orlando-treinadora-da-selecao-brasileira-feminina-sub-20-1794939549751_v2_300x225.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": false,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Live-action de 'A Lenda de Zelda', com papel póstumo de Sam Neill, ganha trailer",
-    "link": "https://www1.folha.uol.com.br/ilustrada/2026/12/a-lenda-de-zelda-com-papel-postumo-de-sam-neill-ganha-trailer-veja.shtml",
-    "photo": "https://imguol.com/c/home/36/2026/12/22/sam-neill-em-cena-de-a-lenda-de-zelda-filme-de-wes-ball-1797952061592_v2_450x337.jpg",
-    "source": "Folha",
-    "is_main": true,
-    "is_carousel": false,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Palomma Duarte volta à Globo em novela protagonizada por Marina Ruy Barbosa",
-    "link": "https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/palomma-duarte-acerta-volta-a-globo-em-novela-protagonizada-por-marina-ruy-barbosa.shtml",
-    "photo": "https://imguol.com/c/home/00/2026/12/22/palomma-duarte-em-garota-do-momento-sua-ultima-novela-da-globo-1797956081230_v2_450x253.jpg",
-    "source": "Folha",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Crítica: Lobotomia imposta a bisavó move investigação furiosa de Adèle Yon",
-    "link": "https://www1.folha.uol.com.br/ilustrada/2026/12/lobotomia-imposta-a-bisavo-move-investigacao-furiosa-de-adele-yon.shtml",
-    "photo": "https://imguol.com/c/home/4c/2026/12/22/jovem-com-cabelos-castanhos-ondulados-na-altura-dos-ombros-veste-casaco-verde-acolchoado-sobre-moletom-cinza-com-capuz-posando-contra-fundo-marrom-escuro-a-escritora-francesa-adele-yon-autora-de-1797956367189_v2_300x300.jpg",
-    "source": "Folha",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Sucesso de audiência na Netflix, 'Rauls' é renovada para segunda temporada",
-    "link": "https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/sucesso-de-audiencia-na-netflix-rauls-e-renovada-para-segunda-temporada.shtml",
-    "photo": "https://imguol.com/c/home/0c/2026/12/22/cena-de-rauls-serie-brasileira-da-netflix-que-liderou-audiencia-em-39-paises-1797956647203_v2_300x300.jpg",
-    "source": "Folha",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Estrela de reality diz ter caído do 3º andar de mansão na lua de mel e passado por cirurgia",
-    "link": "https://www.uol.com.br/splash/noticias/2026/12/22/estrela-de-reality-cai-de-3-andares-durante-lua-de-mel-e-passa-por-cirurgia.htm",
-    "photo": "https://imguol.com/c/splash/46/2026/12/22/bozoma-saint-john-estrela-do-reality-show-the-real-housewives-of-beverly-hills-1797943683912_v2_300x225.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": false,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Os rejeitados da Berghain: por que é tão difícil entrar na boate famosa da Alemanha?",
-    "link": "https://www1.folha.uol.com.br/ilustrada/2026/12/os-rejeitados-da-berghain-por-que-e-tao-dificil-entrar-na-boate-mais-famosa-da-alemanha.shtml",
-    "photo": "https://imguol.com/c/home/df/2026/12/22/fachada-da-boate-berghain-em-berlim-em-marco-de-2025-1797956232499_v2_300x225.jpg",
-    "source": "Folha",
-    "is_main": false,
-    "is_carousel": false,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Cinco intérpretes dão corpo a caminhos distintos no teatro em 2026",
-    "link": "https://www1.folha.uol.com.br/blogs/mise-en-scene/2026/12/cinco-interpretes-dao-corpo-a-caminhos-distintos-no-teatro-em-2026.shtml",
-    "photo": "",
-    "source": "Folha",
-    "is_main": false,
-    "is_carousel": false,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Insistência na indicação de Pomini para Portos escala crise no Republicanos",
-    "link": "https://noticias.uol.com.br/colunas/marcela-mattos/2026/12/22/insistencia-na-indicacao-de-pomini-para-portos-escala-crise-no-republicanos.htm",
-    "photo": "https://imguol.com/c/noticias/81/2026/12/21/anderson-pomini-presidente-da-autoridade-portuaria-de-santos-1797895469076_v2_450x337.jpg",
-    "source": "UOL",
-    "is_main": true,
-    "is_carousel": false,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Enchentes no Paraguai podem levar país à catástrofe, diz presidente Pedro Alliana",
-    "link": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/22/enchentes-no-paraguai-podem-levar-pais-a-catastrofe-diz-presidente.ghtm",
-    "photo": "https://imguol.com/c/noticias/e7/2026/12/20/19dez2026---homem-transporta-passageiros-em-um-barco-ao-longo-de-uma-rua-alagada-em-decorrencia-da-elevacao-das-aguas-do-rio-pilcomayo-em-nanawa-no-paraguai-1797745461165_v2_450x253.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Ataques russos deixam um morto e 36 feridos em Zaporíjia, na Ucrânia",
-    "link": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/22/ataques-russos-deixam-um-morto-e-36-feridos-em-zaporijia.ghtm",
-    "photo": "https://imguol.com/c/noticias/d8/2022/03/07/bandeira-da-russia-esq-e-da-ucrania-dir-durante-protestos-em-2014-pela-anexacao-da-crimeia-pela-russia-1646663640772_v2_300x300.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Motim deixa um morto e 32 feridos em prisão que fica em cidade turística no México",
-    "link": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/22/motim-deixa-um-morto-e-32-feridos-em-prisao-turistica-no-mexico.ghtm",
-    "photo": "https://imguol.com/c/noticias/fe/2026/12/22/familiares-de-detentos-entram-em-confronto-com-membros-da-unidade-de-choque-da-guarda-nacional-durante-uma-operacao-de-seguranca-nos-arredores-da-prisao-de-las-cruces-apos-um-motim-ocorrido-em-acapulco-1797928319632_v2_300x300.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Pai pega prisão perpétua por incendiar caminhão com filho dentro nos EUA",
-    "link": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/22/ucrania-diz-que-novos-ataques-paralisam-ponte-da-crimeia.ghtm",
-    "photo": "https://imguol.com/c/noticias/97/2026/12/11/selo-do-departamento-de-justica-dos-eua-24-de-janeiro-de-2023reuterskevin-lamarque-1797034111982_v2_300x300.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": true,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Nordeste fez 'dever de casa' e Lula deve ajudar mais, diz novo líder do consórcio da região",
-    "link": "https://noticias.uol.com.br/colunas/carlos-madeiro/2026/12/22/novo-chefe-do-consorcio-ne-cobra-apoio-de-lula-nao-estamos-pedindo-favor.htm",
-    "photo": "https://imguol.com/c/noticias/f9/2026/12/21/fabio-mitidieri-discursa-apos-eleito-presidente-do-consorcio-nordeste-1797889488755_v2_300x225.jpg",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": false,
-    "is_video": false,
-    "relateds": []
-  },
-  {
-    "title": "Suspeita de retirar carro de luxo sob custódia da Justiça é presa pela PF em São Paulo",
-    "link": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/22/suspeita-de-subtrair-carro-de-luxo-sob-custodia-da-justica-e-presa.ghtm",
-    "photo": "https://imguol.com/c/noticias/56/2026/11/09/operacao-penelope-da-policia-federal-resgatou-sete-mulheres-em-condicoes-analogas-a-escravidao-em-uma-casa-de-shows-em-novo-progresso-no-para-1794257001381_v2_300x225.png",
-    "source": "UOL",
-    "is_main": false,
-    "is_carousel": false,
-    "is_video": false,
-    "relateds": []
   }
 ]
